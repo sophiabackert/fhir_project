@@ -1,0 +1,24 @@
+{
+  "resourceType": "PractitionerRole",
+  "id": "DIPJHEDCYH2O42C4",
+  "text": {
+    "status": "generated",
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Krankenschwester auf der Geburtsstation</div>"
+  },
+  "active": true,
+  "practitioner": {
+    "reference": "Practitioner/DIPJHEC7KTVVYFBU",
+    "display": "Celine Schulz"
+  },
+  "organization": {
+    "reference": "Organization/DIPJFFHBWND3AHQL",
+    "display": "Geburtsstation"
+  },
+  "code": [ {
+    "coding": [ {
+      "system": "http://terminology.hl7.org/CodeSystem/practitioner-role",
+      "code": "nurse",
+      "display": "Nurse"
+    } ]
+  } ]
+}

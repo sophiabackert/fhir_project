@@ -1,0 +1,24 @@
+{
+  "resourceType": "PractitionerRole",
+  "id": "DIPJHEC4JW36C24B",
+  "text": {
+    "status": "generated",
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Arzt auf der Geburtsstation</div>"
+  },
+  "active": true,
+  "practitioner": {
+    "reference": "Practitioner/DIPJHECUTTJ4KS5H",
+    "display": "Dr. Tina Jantzen"
+  },
+  "organization": {
+    "reference": "Organization/DIPJFFHBWND3AHQL",
+    "display": "Geburtsstation"
+  },
+  "code": [ {
+    "coding": [ {
+      "system": "http://terminology.hl7.org/CodeSystem/practitioner-role",
+      "code": "doctor",
+      "display": "Doctor"
+    } ]
+  } ]
+}
