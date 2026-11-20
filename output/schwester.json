@@ -1,0 +1,32 @@
+{
+  "resourceType": "Practitioner",
+  "id": "DIPJHEC7KTVVYFBU",
+  "meta": {
+    "versionId": "173",
+    "lastUpdated": "2026-11-20T14:44:08.609Z"
+  },
+  "text": {
+    "status": "generated",
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Celine Schulz (Registered Nurse)</div>"
+  },
+  "identifier": [ {
+    "system": "http://www.kh-uzl.de/fhir/practitioners",
+    "value": "NU_00001"
+  } ],
+  "active": true,
+  "name": [ {
+    "use": "official",
+    "family": "Schulz",
+    "given": [ "Celine" ]
+  } ],
+  "gender": "female",
+  "qualification": [ {
+    "code": {
+      "coding": [ {
+        "system": "http://terminology.hl7.org/CodeSystem/v2-0360",
+        "code": "RN",
+        "display": "Registered Nurse"
+      } ]
+    }
+  } ]
+}

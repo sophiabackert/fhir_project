@@ -54,7 +54,8 @@ public class ListPatientNames {
                     : null;
         }
 
-        Files.write(Path.of("namensliste.txt"), names, StandardCharsets.UTF_8);
+        Files.createDirectories(FhirSetup.OUTPUT_DIR);
+        Files.write(FhirSetup.OUTPUT_DIR.resolve("namensliste.txt"), names, StandardCharsets.UTF_8);
         System.out.println(names.size() + " Namen in namensliste.txt geschrieben, "
                 + skipped + " ohne Namen übersprungen, " + pages + " Seite(n).");
     }

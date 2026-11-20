@@ -1,10 +1,18 @@
 {
   "resourceType": "Organization",
   "id": "DIPJFFHBWND3AHQL",
+  "meta": {
+    "versionId": "170",
+    "lastUpdated": "2026-11-20T14:44:08.46Z"
+  },
   "text": {
     "status": "generated",
     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Geburtsstation des MIO Krankenhauses Lübeck.</div>"
   },
+  "identifier": [ {
+    "system": "http://www.kh-uzl.de/fhir/departments",
+    "value": "FA_OBS"
+  } ],
   "active": true,
   "type": [ {
     "coding": [ {

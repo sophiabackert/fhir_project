@@ -1,0 +1,33 @@
+{
+  "resourceType": "Practitioner",
+  "id": "DIPJHECUTTJ4KS5H",
+  "meta": {
+    "versionId": "171",
+    "lastUpdated": "2026-11-20T14:44:08.525Z"
+  },
+  "text": {
+    "status": "generated",
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Dr. Tina Jantzen (Doctor of Medicine)</div>"
+  },
+  "identifier": [ {
+    "system": "http://www.kh-uzl.de/fhir/practitioners",
+    "value": "MD_00001"
+  } ],
+  "active": true,
+  "name": [ {
+    "use": "official",
+    "family": "Jantzen",
+    "given": [ "Tina" ],
+    "prefix": [ "Dr." ]
+  } ],
+  "gender": "female",
+  "qualification": [ {
+    "code": {
+      "coding": [ {
+        "system": "http://terminology.hl7.org/CodeSystem/v2-0360",
+        "code": "MD",
+        "display": "Doctor of Medicine"
+      } ]
+    }
+  } ]
+}

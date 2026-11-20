@@ -1,14 +1,18 @@
 {
   "resourceType": "PractitionerRole",
-  "id": "DIPJHEDCYH2O42C4",
+  "id": "DIPJHEC4JW36C24B",
+  "meta": {
+    "versionId": "75",
+    "lastUpdated": "2026-11-17T11:16:30.799Z"
+  },
   "text": {
     "status": "generated",
-    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Krankenschwester auf der Geburtsstation</div>"
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Arzt auf der Geburtsstation</div>"
   },
   "active": true,
   "practitioner": {
-    "reference": "Practitioner/DIPJHEC7KTVVYFBU",
-    "display": "Celine Schulz"
+    "reference": "Practitioner/DIPJHECUTTJ4KS5H",
+    "display": "Dr. Tina Jantzen"
   },
   "organization": {
     "reference": "Organization/DIPJFFHBWND3AHQL",
@@ -17,8 +21,8 @@
   "code": [ {
     "coding": [ {
       "system": "http://terminology.hl7.org/CodeSystem/practitioner-role",
-      "code": "nurse",
-      "display": "Nurse"
+      "code": "doctor",
+      "display": "Doctor"
     } ]
   } ]
 }
