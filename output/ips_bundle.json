@@ -1,0 +1,77 @@
+{
+  "resourceType": "Bundle",
+  "meta": {
+    "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips" ]
+  },
+  "identifier": {
+    "system": "urn:ietf:rfc:3986",
+    "value": "urn:uuid:d9516ef8-eeaa-4919-9ca5-d38f2a692ff2"
+  },
+  "type": "document",
+  "timestamp": "2026-11-26T15:10:17.834+01:00",
+  "entry": [ {
+    "fullUrl": "urn:uuid:b62735ef-9f14-439b-8296-16c8ebc70553",
+    "resource": {
+      "resourceType": "Composition",
+      "id": "b62735ef-9f14-439b-8296-16c8ebc70553",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips" ]
+      }
+    }
+  }, {
+    "fullUrl": "urn:uuid:7a3095f9-359f-4f15-8644-e3af8d76b576",
+    "resource": {
+      "resourceType": "Patient",
+      "id": "7a3095f9-359f-4f15-8644-e3af8d76b576",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Erika Mustermann (geb. Beispielfrau), geboren am 01.01.1950 in Musterstadt, weiblich, wohnhaft in der Musterstraße 123, 23562 Lübeck, Deutschland</div>"
+      },
+      "extension": [ {
+        "url": "http://hl7.org/fhir/StructureDefinition/patient-birthPlace",
+        "valueAddress": {
+          "city": "Musterstadt"
+        }
+      } ],
+      "name": [ {
+        "use": "official",
+        "family": "Mustermann",
+        "given": [ "Erika" ]
+      }, {
+        "use": "maiden",
+        "family": "Beispielfrau"
+      } ],
+      "gender": "female",
+      "birthDate": "1950-01-01",
+      "address": [ {
+        "use": "home",
+        "text": "Musterstraße 123, 23562 Lübeck, Deutschland",
+        "line": [ "Musterstraße 123" ],
+        "city": "Lübeck",
+        "postalCode": "23562",
+        "country": "DEU"
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:a2db523d-af59-4574-88c3-81d4d4fe956e",
+    "resource": {
+      "resourceType": "Practitioner",
+      "id": "a2db523d-af59-4574-88c3-81d4d4fe956e",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/Practitioner-uv-ips" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Sophia Backert (Autoren der Patient Summary)</div>"
+      },
+      "name": [ {
+        "use": "official",
+        "family": "Backert",
+        "given": [ "Sophia" ]
+      } ]
+    }
+  } ]
+}

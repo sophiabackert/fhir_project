@@ -26,7 +26,9 @@ public class FhirSetup {
         return client;
     }
 
-    /** Setzt die textuelle Zusammenfassung (text.div) einer Ressource. */
+    /** Setzt die textuelle Zusammenfassung (text.div) einer Ressource. - nur für FHIR Erste Schritte */
+    // Ressource → setText
+    // Section → narrative
     public static void setText(DomainResource resource, String text) {
         resource.getText().setStatus(Narrative.NarrativeStatus.GENERATED);
         resource.getText().setDivAsString("<div>" + text + "</div>");
@@ -37,7 +39,7 @@ public class FhirSetup {
         return new CodeableConcept(new Coding(system, code, display));
     }
 
-    /** Referenz der Form "Typ/id" (ohne Server-Basis und Version) mit Anzeigetext. */
+    /** Referenz der Form "Typ/id" (ohne Server-Basis und Version) mit Anzeigetext. - nur für FHIR Erste Schritte */
     public static Reference ref(Resource target, String display) {
         return new Reference(target.fhirType() + "/" + target.getIdElement().getIdPart())
                 .setDisplay(display);
@@ -106,5 +108,13 @@ public class FhirSetup {
         String json = CTX.newJsonParser().setPrettyPrint(true).encodeResourceToString(resource);
         Files.createDirectories(OUTPUT_DIR);
         Files.writeString(OUTPUT_DIR.resolve(filename), json, StandardCharsets.UTF_8);
+    }
+
+    /** Narrative für Stellen, die keine DomainResource sind (z.B. Composition.section.text). */
+    public static Narrative narrative(String text) {
+        Narrative n = new Narrative();
+        n.setStatus(Narrative.NarrativeStatus.GENERATED);
+        n.setDivAsString("<div>" + text + "</div>");
+        return n;
     }
 }

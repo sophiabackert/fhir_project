@@ -26,7 +26,7 @@ public class Main {
 
         // Überarbeitung nach der Musterlösung: vorhandene Ressourcen per PUT aktualisieren (neue Version,
         // keine Duplikate) und die Server-Fassung inkl. meta in die JSON-Dateien schreiben
-        UpdateExistingResources.run(client);
+        //UpdateExistingResources.run(client);
 
         // Nur JSON-Dateien neu vom Server holen, ohne etwas zu ändern:
         // RefreshJsonFiles.run(client);
