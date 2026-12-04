@@ -1,7 +1,4 @@
-import org.hl7.fhir.r4.model.Composition;
-import org.hl7.fhir.r4.model.Patient;
-import org.hl7.fhir.r4.model.Practitioner;
-import org.hl7.fhir.r4.model.Reference;
+import org.hl7.fhir.r4.model.*;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -14,7 +11,7 @@ public class IpsMain {
         Composition composition = new Composition();
         doc.add(composition, "Composition-uv-ips", null);   // MUSS zuerst rein
 
-        // TODO Teil B: Patientin, Autoren, Composition befüllen …
+        //Composition mit Patient, Author
         Patient erika = IpsPatient.build();
         Reference patientRef = doc.add(erika, "Patient-uv-ips", "Erika Mustermann");
 
@@ -27,6 +24,14 @@ public class IpsMain {
             Practitioner author = IpsAuthor.build(person[0], person[1]);
             authorRefs.add(doc.add(author, "Practitioner-uv-ips", person[0] + " " + person[1]));
         }
+
+        // Kopfdaten der Composition (Pflichtfelder laut Composition-uv-ips)
+        composition.setSubject(patientRef);
+        authorRefs.forEach(composition::addAuthor);
+        composition.setStatus(Composition.CompositionStatus.PRELIMINARY);
+        composition.setType(FhirSetup.concept("http://loinc.org", "60591-5", "Patient summary Document"));
+        composition.setDateElement(new DateTimeType(doc.getBundle().getTimestamp()));
+        composition.setTitle("Patient Summary – Erika Mustermann"); // Datum in den Titel?
 
         FhirSetup.save(doc.getBundle(), "ips_bundle.json");
         System.out.println("Gespeichert: output/ips_bundle.json");

@@ -5,24 +5,42 @@
   },
   "identifier": {
     "system": "urn:ietf:rfc:3986",
-    "value": "urn:uuid:d9516ef8-eeaa-4919-9ca5-d38f2a692ff2"
+    "value": "urn:uuid:ed10a6b0-1e64-47a6-8b82-33d59b43b1dd"
   },
   "type": "document",
-  "timestamp": "2026-11-26T15:10:17.834+01:00",
+  "timestamp": "2026-12-04T16:13:39.917+01:00",
   "entry": [ {
-    "fullUrl": "urn:uuid:b62735ef-9f14-439b-8296-16c8ebc70553",
+    "fullUrl": "urn:uuid:87bff013-cce2-40fa-8e9b-348cb5beccf5",
     "resource": {
       "resourceType": "Composition",
-      "id": "b62735ef-9f14-439b-8296-16c8ebc70553",
+      "id": "87bff013-cce2-40fa-8e9b-348cb5beccf5",
       "meta": {
         "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips" ]
-      }
+      },
+      "status": "preliminary",
+      "type": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "60591-5",
+          "display": "Patient summary Document"
+        } ]
+      },
+      "subject": {
+        "reference": "urn:uuid:9a8cf87b-5ab4-4ab5-8db0-26aa9807ff24",
+        "display": "Erika Mustermann"
+      },
+      "date": "2026-12-04T16:13:39+01:00",
+      "author": [ {
+        "reference": "urn:uuid:afe8d7db-eef0-46f0-a4b8-2567855ad964",
+        "display": "Sophia Backert"
+      } ],
+      "title": "Patient Summary – Erika Mustermann"
     }
   }, {
-    "fullUrl": "urn:uuid:7a3095f9-359f-4f15-8644-e3af8d76b576",
+    "fullUrl": "urn:uuid:9a8cf87b-5ab4-4ab5-8db0-26aa9807ff24",
     "resource": {
       "resourceType": "Patient",
-      "id": "7a3095f9-359f-4f15-8644-e3af8d76b576",
+      "id": "9a8cf87b-5ab4-4ab5-8db0-26aa9807ff24",
       "meta": {
         "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips" ]
       },
@@ -56,10 +74,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:a2db523d-af59-4574-88c3-81d4d4fe956e",
+    "fullUrl": "urn:uuid:afe8d7db-eef0-46f0-a4b8-2567855ad964",
     "resource": {
       "resourceType": "Practitioner",
-      "id": "a2db523d-af59-4574-88c3-81d4d4fe956e",
+      "id": "afe8d7db-eef0-46f0-a4b8-2567855ad964",
       "meta": {
         "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/Practitioner-uv-ips" ]
       },
