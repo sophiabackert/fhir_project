@@ -50,6 +50,26 @@ public class IpsMain {
                         + "unter Ampicillin/Sulbactam i.v., 2024-03; keine Anaphylaxie</li></ul>",
                 allergyRefs);
 
+        Reference assMed       = doc.add(IpsMedication.ass(),       "Medication-uv-ips", "ASS 100 mg");
+        Reference ramiprilMed  = doc.add(IpsMedication.ramipril(),  "Medication-uv-ips", "Ramipril 5 mg");
+        Reference metforminMed = doc.add(IpsMedication.metformin(), "Medication-uv-ips", "Metformin 500 mg");
+
+        List<Reference> medRefs = new ArrayList<>();
+        medRefs.add(doc.add(IpsMedication.assStatement(assMed, patientRef),
+                "MedicationStatement-uv-ips", "ASS 100 mg"));
+        medRefs.add(doc.add(IpsMedication.ramiprilStatement(ramiprilMed, patientRef),
+                "MedicationStatement-uv-ips", "Ramipril 5 mg"));
+        medRefs.add(doc.add(IpsMedication.metforminStatement(metforminMed, patientRef),
+                "MedicationStatement-uv-ips", "Metformin 500 mg"));
+
+        addSection(composition, "Medication Summary", "10160-0",
+                "History of Medication use Narrative",
+                "<ul><li>ASS 100 mg Tablette, 1-0-0</li>"
+                        + "<li>Ramipril 5 mg Tablette, 1-0-0</li>"
+                        + "<li>Metformin 500 mg Tablette, 1-0-1 zu den Mahlzeiten</li></ul>"
+                        + "<p>Stand: Medikationsplan des Hausarztes, 2026-10-01</p>",
+                medRefs);
+
         FhirSetup.save(doc.getBundle(), "ips_bundle.json");
         System.out.println("Gespeichert: output/ips_bundle.json");
     }

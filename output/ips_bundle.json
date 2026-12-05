@@ -5,15 +5,15 @@
   },
   "identifier": {
     "system": "urn:ietf:rfc:3986",
-    "value": "urn:uuid:c03dd0b7-492e-4c4a-8e89-e240d88610a4"
+    "value": "urn:uuid:9107f92c-7d3b-43a4-82fc-d8f7d34a532a"
   },
   "type": "document",
-  "timestamp": "2026-12-05T15:48:20.552+01:00",
+  "timestamp": "2026-12-05T16:34:58.041+01:00",
   "entry": [ {
-    "fullUrl": "urn:uuid:39a79da0-c9af-4fe9-8e6b-0c55b059fc80",
+    "fullUrl": "urn:uuid:f1f7dd5b-a2f9-4de4-aa00-81d921c7ce5c",
     "resource": {
       "resourceType": "Composition",
-      "id": "39a79da0-c9af-4fe9-8e6b-0c55b059fc80",
+      "id": "f1f7dd5b-a2f9-4de4-aa00-81d921c7ce5c",
       "meta": {
         "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips" ]
       },
@@ -26,13 +26,16 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:20ebe163-44ac-45cc-9951-562d9b286037",
+        "reference": "urn:uuid:fc435506-8683-4798-b1ca-1090a7c15be9",
         "display": "Erika Mustermann"
       },
-      "date": "2026-12-05T15:48:20+01:00",
+      "date": "2026-12-05T16:34:58+01:00",
       "author": [ {
-        "reference": "urn:uuid:77a0c2b9-0fbe-4396-b9f2-f0960064bc4b",
+        "reference": "urn:uuid:7f3e3cab-a97f-4f94-a41b-4990600fba2e",
         "display": "Sophia Backert"
+      }, {
+        "reference": "urn:uuid:51d66041-a83b-40d2-846a-883f4b931ce3",
+        "display": "Amanda Kayserling"
       } ],
       "title": "Patient Summary – Erika Mustermann",
       "section": [ {
@@ -49,10 +52,10 @@
           "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>3-Gefäß-KHK, seit 01.02.2026, Schweregrad mild</li><li>Demenz bei Alzheimer-Krankheit, seit 2020</li></ul></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:dfe6cc48-d4c1-4e59-a34d-8245c3a13d28",
+          "reference": "urn:uuid:c787ebdf-cc4a-47c9-a8a8-26d9286e7711",
           "display": "3-Gefäß-KHK"
         }, {
-          "reference": "urn:uuid:a219c105-d72e-4050-87f1-645e2445a808",
+          "reference": "urn:uuid:373c3a31-1d88-409f-9840-53e1466dd9e4",
           "display": "Demenz bei Alzheimer-Krankheit"
         } ]
       }, {
@@ -69,22 +72,45 @@
           "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Gluten (keine weiteren Informationen)</li><li>Pistazien (keine weiteren Informationen)</li><li>Penicillin (vermutet, unbestätigt): Gesichtsschwellung und juckender Ausschlag unter Ampicillin/Sulbactam i.v., 2024-03; keine Anaphylaxie</li></ul></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:bf772ffe-d5e2-48a7-865b-95de60fc3ab7",
+          "reference": "urn:uuid:1d1041e5-ba4c-4a59-8acb-d0e8e2a43a31",
           "display": "Gluten"
         }, {
-          "reference": "urn:uuid:86337672-3a52-411e-ba54-738eea346821",
+          "reference": "urn:uuid:17926a7a-723d-4699-bc5d-c259ede6a246",
           "display": "Pistazien"
         }, {
-          "reference": "urn:uuid:820a4609-3ab4-4ee1-b909-f774600445b0",
+          "reference": "urn:uuid:a9480716-b4e4-4750-9803-1937bf49f74d",
           "display": "Penicillin"
+        } ]
+      }, {
+        "title": "Medication Summary",
+        "code": {
+          "coding": [ {
+            "system": "http://loinc.org",
+            "code": "10160-0",
+            "display": "History of Medication use Narrative"
+          } ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>ASS 100 mg Tablette, 1-0-0</li><li>Ramipril 5 mg Tablette, 1-0-0</li><li>Metformin 500 mg Tablette, 1-0-1 zu den Mahlzeiten</li></ul><p>Stand: Medikationsplan des Hausarztes, 2026-10-01</p></div>"
+        },
+        "entry": [ {
+          "reference": "urn:uuid:cd07bb05-e7d7-4e3c-9c48-931a8c6d0eb8",
+          "display": "ASS 100 mg"
+        }, {
+          "reference": "urn:uuid:1eadce4c-524a-48a5-84c5-cd8e7f1a871c",
+          "display": "Ramipril 5 mg"
+        }, {
+          "reference": "urn:uuid:180e11de-bbfe-4463-beab-896c233d21de",
+          "display": "Metformin 500 mg"
         } ]
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:20ebe163-44ac-45cc-9951-562d9b286037",
+    "fullUrl": "urn:uuid:fc435506-8683-4798-b1ca-1090a7c15be9",
     "resource": {
       "resourceType": "Patient",
-      "id": "20ebe163-44ac-45cc-9951-562d9b286037",
+      "id": "fc435506-8683-4798-b1ca-1090a7c15be9",
       "meta": {
         "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips" ]
       },
@@ -118,10 +144,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:77a0c2b9-0fbe-4396-b9f2-f0960064bc4b",
+    "fullUrl": "urn:uuid:7f3e3cab-a97f-4f94-a41b-4990600fba2e",
     "resource": {
       "resourceType": "Practitioner",
-      "id": "77a0c2b9-0fbe-4396-b9f2-f0960064bc4b",
+      "id": "7f3e3cab-a97f-4f94-a41b-4990600fba2e",
       "meta": {
         "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/Practitioner-uv-ips" ]
       },
@@ -136,10 +162,28 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:dfe6cc48-d4c1-4e59-a34d-8245c3a13d28",
+    "fullUrl": "urn:uuid:51d66041-a83b-40d2-846a-883f4b931ce3",
+    "resource": {
+      "resourceType": "Practitioner",
+      "id": "51d66041-a83b-40d2-846a-883f4b931ce3",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/Practitioner-uv-ips" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Amanda Kayserling (Autoren der Patient Summary)</div>"
+      },
+      "name": [ {
+        "use": "official",
+        "family": "Kayserling",
+        "given": [ "Amanda" ]
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:c787ebdf-cc4a-47c9-a8a8-26d9286e7711",
     "resource": {
       "resourceType": "Condition",
-      "id": "dfe6cc48-d4c1-4e59-a34d-8245c3a13d28",
+      "id": "c787ebdf-cc4a-47c9-a8a8-26d9286e7711",
       "meta": {
         "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips" ]
       },
@@ -184,7 +228,7 @@
         "text": "3-Gefäß-KHK"
       },
       "subject": {
-        "reference": "urn:uuid:20ebe163-44ac-45cc-9951-562d9b286037",
+        "reference": "urn:uuid:fc435506-8683-4798-b1ca-1090a7c15be9",
         "display": "Erika Mustermann"
       },
       "onsetDateTime": "2019-06-12",
@@ -201,10 +245,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:a219c105-d72e-4050-87f1-645e2445a808",
+    "fullUrl": "urn:uuid:373c3a31-1d88-409f-9840-53e1466dd9e4",
     "resource": {
       "resourceType": "Condition",
-      "id": "a219c105-d72e-4050-87f1-645e2445a808",
+      "id": "373c3a31-1d88-409f-9840-53e1466dd9e4",
       "meta": {
         "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips" ]
       },
@@ -248,7 +292,7 @@
         "text": "Demenz bei Alzheimer-Krankheit"
       },
       "subject": {
-        "reference": "urn:uuid:20ebe163-44ac-45cc-9951-562d9b286037",
+        "reference": "urn:uuid:fc435506-8683-4798-b1ca-1090a7c15be9",
         "display": "Erika Mustermann"
       },
       "onsetDateTime": "2020",
@@ -261,10 +305,10 @@
       }
     }
   }, {
-    "fullUrl": "urn:uuid:bf772ffe-d5e2-48a7-865b-95de60fc3ab7",
+    "fullUrl": "urn:uuid:1d1041e5-ba4c-4a59-8acb-d0e8e2a43a31",
     "resource": {
       "resourceType": "AllergyIntolerance",
-      "id": "bf772ffe-d5e2-48a7-865b-95de60fc3ab7",
+      "id": "1d1041e5-ba4c-4a59-8acb-d0e8e2a43a31",
       "meta": {
         "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips" ]
       },
@@ -289,7 +333,7 @@
         "text": "Gluten"
       },
       "patient": {
-        "reference": "urn:uuid:20ebe163-44ac-45cc-9951-562d9b286037",
+        "reference": "urn:uuid:fc435506-8683-4798-b1ca-1090a7c15be9",
         "display": "Erika Mustermann"
       },
       "note": [ {
@@ -297,10 +341,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:86337672-3a52-411e-ba54-738eea346821",
+    "fullUrl": "urn:uuid:17926a7a-723d-4699-bc5d-c259ede6a246",
     "resource": {
       "resourceType": "AllergyIntolerance",
-      "id": "86337672-3a52-411e-ba54-738eea346821",
+      "id": "17926a7a-723d-4699-bc5d-c259ede6a246",
       "meta": {
         "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips" ]
       },
@@ -325,7 +369,7 @@
         "text": "Pistazien"
       },
       "patient": {
-        "reference": "urn:uuid:20ebe163-44ac-45cc-9951-562d9b286037",
+        "reference": "urn:uuid:fc435506-8683-4798-b1ca-1090a7c15be9",
         "display": "Erika Mustermann"
       },
       "note": [ {
@@ -333,10 +377,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:820a4609-3ab4-4ee1-b909-f774600445b0",
+    "fullUrl": "urn:uuid:a9480716-b4e4-4750-9803-1937bf49f74d",
     "resource": {
       "resourceType": "AllergyIntolerance",
-      "id": "820a4609-3ab4-4ee1-b909-f774600445b0",
+      "id": "a9480716-b4e4-4750-9803-1937bf49f74d",
       "meta": {
         "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips" ]
       },
@@ -370,7 +414,7 @@
         "text": "Penicillin (vermutete Allergie)"
       },
       "patient": {
-        "reference": "urn:uuid:20ebe163-44ac-45cc-9951-562d9b286037",
+        "reference": "urn:uuid:fc435506-8683-4798-b1ca-1090a7c15be9",
         "display": "Erika Mustermann"
       },
       "onsetDateTime": "2024-03",
@@ -404,6 +448,305 @@
         "description": "Reaktion am 2. Behandlungstag der i.v.-Therapie",
         "onset": "2024-03",
         "severity": "moderate"
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:afbc31c1-f331-454a-8764-4ab6a8e84d60",
+    "resource": {
+      "resourceType": "Medication",
+      "id": "afbc31c1-f331-454a-8764-4ab6a8e84d60",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/Medication-uv-ips" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">ASS 100 mg Tablette</div>"
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "387458008",
+          "display": "Aspirin (substance)"
+        } ],
+        "text": "ASS 100 mg Tablette"
+      },
+      "form": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "46992007",
+          "display": "Pill (basic dose form)"
+        } ]
+      },
+      "ingredient": [ {
+        "itemCodeableConcept": {
+          "coding": [ {
+            "system": "http://snomed.info/sct",
+            "code": "387458008",
+            "display": "Aspirin (substance)"
+          } ],
+          "text": "ASS 100 mg Tablette"
+        },
+        "strength": {
+          "numerator": {
+            "value": 100.0,
+            "unit": "mg",
+            "system": "http://unitsofmeasure.org",
+            "code": "mg"
+          },
+          "denominator": {
+            "value": 1,
+            "unit": "Tablette"
+          }
+        }
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:044aca86-b322-4336-8a9e-3c5a9201eee3",
+    "resource": {
+      "resourceType": "Medication",
+      "id": "044aca86-b322-4336-8a9e-3c5a9201eee3",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/Medication-uv-ips" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Ramipril 5 mg Tablette</div>"
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "386872004",
+          "display": "Ramipril (substance)"
+        } ],
+        "text": "Ramipril 5 mg Tablette"
+      },
+      "form": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "46992007",
+          "display": "Pill (basic dose form)"
+        } ]
+      },
+      "ingredient": [ {
+        "itemCodeableConcept": {
+          "coding": [ {
+            "system": "http://snomed.info/sct",
+            "code": "386872004",
+            "display": "Ramipril (substance)"
+          } ],
+          "text": "Ramipril 5 mg Tablette"
+        },
+        "strength": {
+          "numerator": {
+            "value": 5.0,
+            "unit": "mg",
+            "system": "http://unitsofmeasure.org",
+            "code": "mg"
+          },
+          "denominator": {
+            "value": 1,
+            "unit": "Tablette"
+          }
+        }
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:90c67e44-9d88-43fb-9268-b9438b0da403",
+    "resource": {
+      "resourceType": "Medication",
+      "id": "90c67e44-9d88-43fb-9268-b9438b0da403",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/Medication-uv-ips" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Metformin 500 mg Tablette</div>"
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "372567009",
+          "display": "Metformin (substance)"
+        } ],
+        "text": "Metformin 500 mg Tablette"
+      },
+      "form": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "46992007",
+          "display": "Pill (basic dose form)"
+        } ]
+      },
+      "ingredient": [ {
+        "itemCodeableConcept": {
+          "coding": [ {
+            "system": "http://snomed.info/sct",
+            "code": "372567009",
+            "display": "Metformin (substance)"
+          } ],
+          "text": "Metformin 500 mg Tablette"
+        },
+        "strength": {
+          "numerator": {
+            "value": 500.0,
+            "unit": "mg",
+            "system": "http://unitsofmeasure.org",
+            "code": "mg"
+          },
+          "denominator": {
+            "value": 1,
+            "unit": "Tablette"
+          }
+        }
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:cd07bb05-e7d7-4e3c-9c48-931a8c6d0eb8",
+    "resource": {
+      "resourceType": "MedicationStatement",
+      "id": "cd07bb05-e7d7-4e3c-9c48-931a8c6d0eb8",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">ASS 100 mg, 1-0-0</div>"
+      },
+      "status": "active",
+      "medicationReference": {
+        "reference": "urn:uuid:afbc31c1-f331-454a-8764-4ab6a8e84d60",
+        "display": "ASS 100 mg"
+      },
+      "subject": {
+        "reference": "urn:uuid:fc435506-8683-4798-b1ca-1090a7c15be9",
+        "display": "Erika Mustermann"
+      },
+      "dateAsserted": "2026-10-01",
+      "note": [ {
+        "text": "Quelle: Medikationsplan des Hausarztes, Stand 2026-10-01"
+      } ],
+      "dosage": [ {
+        "sequence": 1,
+        "text": "1-0-0: 1 Tablette morgens",
+        "timing": {
+          "repeat": {
+            "frequency": 1,
+            "period": 1,
+            "periodUnit": "d",
+            "when": [ "MORN" ]
+          }
+        },
+        "doseAndRate": [ {
+          "doseQuantity": {
+            "value": 1,
+            "unit": "Tablette"
+          }
+        } ]
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:1eadce4c-524a-48a5-84c5-cd8e7f1a871c",
+    "resource": {
+      "resourceType": "MedicationStatement",
+      "id": "1eadce4c-524a-48a5-84c5-cd8e7f1a871c",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Ramipril 5 mg, 1-0-0</div>"
+      },
+      "status": "active",
+      "medicationReference": {
+        "reference": "urn:uuid:044aca86-b322-4336-8a9e-3c5a9201eee3",
+        "display": "Ramipril 5 mg"
+      },
+      "subject": {
+        "reference": "urn:uuid:fc435506-8683-4798-b1ca-1090a7c15be9",
+        "display": "Erika Mustermann"
+      },
+      "dateAsserted": "2026-10-01",
+      "note": [ {
+        "text": "Quelle: Medikationsplan des Hausarztes, Stand 2026-10-01"
+      } ],
+      "dosage": [ {
+        "sequence": 1,
+        "text": "1-0-0: 1 Tablette morgens",
+        "timing": {
+          "repeat": {
+            "frequency": 1,
+            "period": 1,
+            "periodUnit": "d",
+            "when": [ "MORN" ]
+          }
+        },
+        "doseAndRate": [ {
+          "doseQuantity": {
+            "value": 1,
+            "unit": "Tablette"
+          }
+        } ]
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:180e11de-bbfe-4463-beab-896c233d21de",
+    "resource": {
+      "resourceType": "MedicationStatement",
+      "id": "180e11de-bbfe-4463-beab-896c233d21de",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Metformin 500 mg, 1-0-1 zu den Mahlzeiten</div>"
+      },
+      "status": "active",
+      "medicationReference": {
+        "reference": "urn:uuid:90c67e44-9d88-43fb-9268-b9438b0da403",
+        "display": "Metformin 500 mg"
+      },
+      "subject": {
+        "reference": "urn:uuid:fc435506-8683-4798-b1ca-1090a7c15be9",
+        "display": "Erika Mustermann"
+      },
+      "dateAsserted": "2026-10-01",
+      "note": [ {
+        "text": "Quelle: Medikationsplan des Hausarztes, Stand 2026-10-01"
+      } ],
+      "dosage": [ {
+        "sequence": 1,
+        "text": "1-0-1: 1 Tablette morgens zum Frühstück",
+        "timing": {
+          "repeat": {
+            "frequency": 1,
+            "period": 1,
+            "periodUnit": "d",
+            "when": [ "CM" ]
+          }
+        },
+        "doseAndRate": [ {
+          "doseQuantity": {
+            "value": 1,
+            "unit": "Tablette"
+          }
+        } ]
+      }, {
+        "sequence": 2,
+        "text": "1-0-1: 1 Tablette abends zum Abendessen",
+        "timing": {
+          "repeat": {
+            "frequency": 1,
+            "period": 1,
+            "periodUnit": "d",
+            "when": [ "CV" ]
+          }
+        },
+        "doseAndRate": [ {
+          "doseQuantity": {
+            "value": 1,
+            "unit": "Tablette"
+          }
+        } ]
       } ]
     }
   } ]
