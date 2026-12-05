@@ -20,6 +20,7 @@ public class IpsMain {
         List<Reference> authorRefs = new ArrayList<>();
         String[][] gruppe = {
                 {"Sophia", "Backert"},
+                {"Amanda", "Kayserling"}
                 // alle Gruppenmitglieder
         };
         for (String[] person : gruppe) {
@@ -36,7 +37,30 @@ public class IpsMain {
         composition.setTitle("Patient Summary – Erika Mustermann"); // Datum in den Titel?
         IpsProblems.addSection(doc, composition, patientRef);
 
+        List<Reference> allergyRefs = new ArrayList<>();
+        allergyRefs.add(doc.add(IpsAllergies.gluten(patientRef), "AllergyIntolerance-uv-ips", "Gluten"));
+        allergyRefs.add(doc.add(IpsAllergies.pistazien(patientRef), "AllergyIntolerance-uv-ips", "Pistazien"));
+        allergyRefs.add(doc.add(IpsAllergies.penicillin(patientRef), "AllergyIntolerance-uv-ips", "Penicillin"));
+
+        addSection(composition, "Allergies and Intolerances", "48765-2",
+                "Allergies and adverse reactions Document",
+                "<ul><li>Gluten (keine weiteren Informationen)</li>"
+                        + "<li>Pistazien (keine weiteren Informationen)</li>"
+                        + "<li>Penicillin (vermutet, unbestätigt): Gesichtsschwellung und juckender Ausschlag "
+                        + "unter Ampicillin/Sulbactam i.v., 2024-03; keine Anaphylaxie</li></ul>",
+                allergyRefs);
+
         FhirSetup.save(doc.getBundle(), "ips_bundle.json");
         System.out.println("Gespeichert: output/ips_bundle.json");
     }
+
+    static void addSection(Composition c, String title, String loinc, String loincDisplay,
+                           String html, List<Reference> entries) {
+        Composition.SectionComponent s = c.addSection();
+        s.setTitle(title);
+        s.setCode(FhirSetup.concept("http://loinc.org", loinc, loincDisplay));
+        s.setText(FhirSetup.narrative(html));
+        entries.forEach(s::addEntry);
+    }
+
 }

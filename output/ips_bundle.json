@@ -5,15 +5,15 @@
   },
   "identifier": {
     "system": "urn:ietf:rfc:3986",
-    "value": "urn:uuid:01aae37f-0784-4373-a32e-f5eb2200ddd8"
+    "value": "urn:uuid:c03dd0b7-492e-4c4a-8e89-e240d88610a4"
   },
   "type": "document",
-  "timestamp": "2026-12-05T12:41:48.371+01:00",
+  "timestamp": "2026-12-05T15:48:20.552+01:00",
   "entry": [ {
-    "fullUrl": "urn:uuid:c0f1f148-7f96-4176-8b5e-65bd3366d9db",
+    "fullUrl": "urn:uuid:39a79da0-c9af-4fe9-8e6b-0c55b059fc80",
     "resource": {
       "resourceType": "Composition",
-      "id": "c0f1f148-7f96-4176-8b5e-65bd3366d9db",
+      "id": "39a79da0-c9af-4fe9-8e6b-0c55b059fc80",
       "meta": {
         "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips" ]
       },
@@ -26,12 +26,12 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:44b0ecc4-0ccc-40a8-8489-b721c2ad45e8",
+        "reference": "urn:uuid:20ebe163-44ac-45cc-9951-562d9b286037",
         "display": "Erika Mustermann"
       },
-      "date": "2026-12-05T12:41:48+01:00",
+      "date": "2026-12-05T15:48:20+01:00",
       "author": [ {
-        "reference": "urn:uuid:19944892-fa49-46fd-baff-1e1928535503",
+        "reference": "urn:uuid:77a0c2b9-0fbe-4396-b9f2-f0960064bc4b",
         "display": "Sophia Backert"
       } ],
       "title": "Patient Summary – Erika Mustermann",
@@ -49,19 +49,42 @@
           "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>3-Gefäß-KHK, seit 01.02.2026, Schweregrad mild</li><li>Demenz bei Alzheimer-Krankheit, seit 2020</li></ul></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:4048ff0c-2b7b-459c-acf0-26599c6d25c7",
+          "reference": "urn:uuid:dfe6cc48-d4c1-4e59-a34d-8245c3a13d28",
           "display": "3-Gefäß-KHK"
         }, {
-          "reference": "urn:uuid:646682ea-6ca2-49bb-9a53-79630d1cd369",
+          "reference": "urn:uuid:a219c105-d72e-4050-87f1-645e2445a808",
           "display": "Demenz bei Alzheimer-Krankheit"
+        } ]
+      }, {
+        "title": "Allergies and Intolerances",
+        "code": {
+          "coding": [ {
+            "system": "http://loinc.org",
+            "code": "48765-2",
+            "display": "Allergies and adverse reactions Document"
+          } ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Gluten (keine weiteren Informationen)</li><li>Pistazien (keine weiteren Informationen)</li><li>Penicillin (vermutet, unbestätigt): Gesichtsschwellung und juckender Ausschlag unter Ampicillin/Sulbactam i.v., 2024-03; keine Anaphylaxie</li></ul></div>"
+        },
+        "entry": [ {
+          "reference": "urn:uuid:bf772ffe-d5e2-48a7-865b-95de60fc3ab7",
+          "display": "Gluten"
+        }, {
+          "reference": "urn:uuid:86337672-3a52-411e-ba54-738eea346821",
+          "display": "Pistazien"
+        }, {
+          "reference": "urn:uuid:820a4609-3ab4-4ee1-b909-f774600445b0",
+          "display": "Penicillin"
         } ]
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:44b0ecc4-0ccc-40a8-8489-b721c2ad45e8",
+    "fullUrl": "urn:uuid:20ebe163-44ac-45cc-9951-562d9b286037",
     "resource": {
       "resourceType": "Patient",
-      "id": "44b0ecc4-0ccc-40a8-8489-b721c2ad45e8",
+      "id": "20ebe163-44ac-45cc-9951-562d9b286037",
       "meta": {
         "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips" ]
       },
@@ -95,10 +118,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:19944892-fa49-46fd-baff-1e1928535503",
+    "fullUrl": "urn:uuid:77a0c2b9-0fbe-4396-b9f2-f0960064bc4b",
     "resource": {
       "resourceType": "Practitioner",
-      "id": "19944892-fa49-46fd-baff-1e1928535503",
+      "id": "77a0c2b9-0fbe-4396-b9f2-f0960064bc4b",
       "meta": {
         "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/Practitioner-uv-ips" ]
       },
@@ -113,10 +136,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:4048ff0c-2b7b-459c-acf0-26599c6d25c7",
+    "fullUrl": "urn:uuid:dfe6cc48-d4c1-4e59-a34d-8245c3a13d28",
     "resource": {
       "resourceType": "Condition",
-      "id": "4048ff0c-2b7b-459c-acf0-26599c6d25c7",
+      "id": "dfe6cc48-d4c1-4e59-a34d-8245c3a13d28",
       "meta": {
         "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips" ]
       },
@@ -161,7 +184,7 @@
         "text": "3-Gefäß-KHK"
       },
       "subject": {
-        "reference": "urn:uuid:44b0ecc4-0ccc-40a8-8489-b721c2ad45e8",
+        "reference": "urn:uuid:20ebe163-44ac-45cc-9951-562d9b286037",
         "display": "Erika Mustermann"
       },
       "onsetDateTime": "2019-06-12",
@@ -178,10 +201,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:646682ea-6ca2-49bb-9a53-79630d1cd369",
+    "fullUrl": "urn:uuid:a219c105-d72e-4050-87f1-645e2445a808",
     "resource": {
       "resourceType": "Condition",
-      "id": "646682ea-6ca2-49bb-9a53-79630d1cd369",
+      "id": "a219c105-d72e-4050-87f1-645e2445a808",
       "meta": {
         "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips" ]
       },
@@ -225,7 +248,7 @@
         "text": "Demenz bei Alzheimer-Krankheit"
       },
       "subject": {
-        "reference": "urn:uuid:44b0ecc4-0ccc-40a8-8489-b721c2ad45e8",
+        "reference": "urn:uuid:20ebe163-44ac-45cc-9951-562d9b286037",
         "display": "Erika Mustermann"
       },
       "onsetDateTime": "2020",
@@ -236,6 +259,152 @@
         } ],
         "display": "Befunder (Name unbekannt)"
       }
+    }
+  }, {
+    "fullUrl": "urn:uuid:bf772ffe-d5e2-48a7-865b-95de60fc3ab7",
+    "resource": {
+      "resourceType": "AllergyIntolerance",
+      "id": "bf772ffe-d5e2-48a7-865b-95de60fc3ab7",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Gluten (keine weiteren Informationen bekannt)</div>"
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+          "code": "active",
+          "display": "Active"
+        } ]
+      },
+      "category": [ "food" ],
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "89811004",
+          "display": "Gluten (substance)"
+        } ],
+        "text": "Gluten"
+      },
+      "patient": {
+        "reference": "urn:uuid:20ebe163-44ac-45cc-9951-562d9b286037",
+        "display": "Erika Mustermann"
+      },
+      "note": [ {
+        "text": "Keine weiteren Informationen bekannt."
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:86337672-3a52-411e-ba54-738eea346821",
+    "resource": {
+      "resourceType": "AllergyIntolerance",
+      "id": "86337672-3a52-411e-ba54-738eea346821",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Pistazien (keine weiteren Informationen bekannt)</div>"
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+          "code": "active",
+          "display": "Active"
+        } ]
+      },
+      "category": [ "food" ],
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "227512001",
+          "display": "Pistachio nut (substance)"
+        } ],
+        "text": "Pistazien"
+      },
+      "patient": {
+        "reference": "urn:uuid:20ebe163-44ac-45cc-9951-562d9b286037",
+        "display": "Erika Mustermann"
+      },
+      "note": [ {
+        "text": "Keine weiteren Informationen bekannt."
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:820a4609-3ab4-4ee1-b909-f774600445b0",
+    "resource": {
+      "resourceType": "AllergyIntolerance",
+      "id": "820a4609-3ab4-4ee1-b909-f774600445b0",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Vermutete Penicillin-Allergie (unbestätigt), 2024-03: Gesichtsschwellung und juckender Ausschlag unter Ampicillin/Sulbactam; keine Anaphylaxie</div>"
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+          "code": "active",
+          "display": "Active"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+          "code": "unconfirmed",
+          "display": "Unconfirmed"
+        } ]
+      },
+      "type": "allergy",
+      "category": [ "medication" ],
+      "criticality": "low",
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "764146007",
+          "display": "Substance with penicillin structure (substance)"
+        } ],
+        "text": "Penicillin (vermutete Allergie)"
+      },
+      "patient": {
+        "reference": "urn:uuid:20ebe163-44ac-45cc-9951-562d9b286037",
+        "display": "Erika Mustermann"
+      },
+      "onsetDateTime": "2024-03",
+      "note": [ {
+        "text": "Aufgetreten unter Ampicillin/Sulbactam i.v. zur Behandlung der postoperativen Pneumonie nach TEP. Keine Atemnot, kein Kreislaufabfall, keine Anaphylaxie. Weiterbehandlung der Pneumonie mit Levofloxacin."
+      } ],
+      "reaction": [ {
+        "substance": {
+          "coding": [ {
+            "system": "http://www.whocc.no/atc",
+            "code": "J01CR01",
+            "display": "ampicillin and beta-lactamase inhibitor"
+          } ],
+          "text": "Ampicillin/Sulbactam i.v."
+        },
+        "manifestation": [ {
+          "coding": [ {
+            "system": "http://snomed.info/sct",
+            "code": "278528006",
+            "display": "Facial swelling (finding)"
+          } ],
+          "text": "Schwellung im Gesicht (Lippen, Augenlider)"
+        }, {
+          "coding": [ {
+            "system": "http://snomed.info/sct",
+            "code": "1264021005",
+            "display": "Eruption of skin of face (disorder)"
+          } ],
+          "text": "Juckender Ausschlag an Gesicht und Hals"
+        } ],
+        "description": "Reaktion am 2. Behandlungstag der i.v.-Therapie",
+        "onset": "2024-03",
+        "severity": "moderate"
+      } ]
     }
   } ]
 }
