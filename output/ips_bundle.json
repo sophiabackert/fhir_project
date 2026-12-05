@@ -5,15 +5,15 @@
   },
   "identifier": {
     "system": "urn:ietf:rfc:3986",
-    "value": "urn:uuid:ed10a6b0-1e64-47a6-8b82-33d59b43b1dd"
+    "value": "urn:uuid:01aae37f-0784-4373-a32e-f5eb2200ddd8"
   },
   "type": "document",
-  "timestamp": "2026-12-04T16:13:39.917+01:00",
+  "timestamp": "2026-12-05T12:41:48.371+01:00",
   "entry": [ {
-    "fullUrl": "urn:uuid:87bff013-cce2-40fa-8e9b-348cb5beccf5",
+    "fullUrl": "urn:uuid:c0f1f148-7f96-4176-8b5e-65bd3366d9db",
     "resource": {
       "resourceType": "Composition",
-      "id": "87bff013-cce2-40fa-8e9b-348cb5beccf5",
+      "id": "c0f1f148-7f96-4176-8b5e-65bd3366d9db",
       "meta": {
         "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips" ]
       },
@@ -26,21 +26,42 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:9a8cf87b-5ab4-4ab5-8db0-26aa9807ff24",
+        "reference": "urn:uuid:44b0ecc4-0ccc-40a8-8489-b721c2ad45e8",
         "display": "Erika Mustermann"
       },
-      "date": "2026-12-04T16:13:39+01:00",
+      "date": "2026-12-05T12:41:48+01:00",
       "author": [ {
-        "reference": "urn:uuid:afe8d7db-eef0-46f0-a4b8-2567855ad964",
+        "reference": "urn:uuid:19944892-fa49-46fd-baff-1e1928535503",
         "display": "Sophia Backert"
       } ],
-      "title": "Patient Summary – Erika Mustermann"
+      "title": "Patient Summary – Erika Mustermann",
+      "section": [ {
+        "title": "Aktuelle Probleme",
+        "code": {
+          "coding": [ {
+            "system": "http://loinc.org",
+            "code": "11450-4",
+            "display": "Problem list - Reported"
+          } ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>3-Gefäß-KHK, seit 01.02.2026, Schweregrad mild</li><li>Demenz bei Alzheimer-Krankheit, seit 2020</li></ul></div>"
+        },
+        "entry": [ {
+          "reference": "urn:uuid:4048ff0c-2b7b-459c-acf0-26599c6d25c7",
+          "display": "3-Gefäß-KHK"
+        }, {
+          "reference": "urn:uuid:646682ea-6ca2-49bb-9a53-79630d1cd369",
+          "display": "Demenz bei Alzheimer-Krankheit"
+        } ]
+      } ]
     }
   }, {
-    "fullUrl": "urn:uuid:9a8cf87b-5ab4-4ab5-8db0-26aa9807ff24",
+    "fullUrl": "urn:uuid:44b0ecc4-0ccc-40a8-8489-b721c2ad45e8",
     "resource": {
       "resourceType": "Patient",
-      "id": "9a8cf87b-5ab4-4ab5-8db0-26aa9807ff24",
+      "id": "44b0ecc4-0ccc-40a8-8489-b721c2ad45e8",
       "meta": {
         "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips" ]
       },
@@ -74,10 +95,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:afe8d7db-eef0-46f0-a4b8-2567855ad964",
+    "fullUrl": "urn:uuid:19944892-fa49-46fd-baff-1e1928535503",
     "resource": {
       "resourceType": "Practitioner",
-      "id": "afe8d7db-eef0-46f0-a4b8-2567855ad964",
+      "id": "19944892-fa49-46fd-baff-1e1928535503",
       "meta": {
         "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/Practitioner-uv-ips" ]
       },
@@ -90,6 +111,131 @@
         "family": "Backert",
         "given": [ "Sophia" ]
       } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:4048ff0c-2b7b-459c-acf0-26599c6d25c7",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "4048ff0c-2b7b-459c-acf0-26599c6d25c7",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">3-Gefäß-KHK, aktiv, bestätigt. Seit 12.06.2019, erneut befundet/therapiert am 01.02.2026, Schweregrad: mild (subjektive Einschätzung des Befunders, gut medikamentös therapierbar). Befunder: unbekannt.</div>"
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "active",
+          "display": "Active"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed",
+          "display": "Confirmed"
+        } ]
+      },
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+          "code": "problem-list-item",
+          "display": "Problem List Item"
+        } ]
+      } ],
+      "severity": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "255604002",
+          "display": "Mild"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "233817007",
+          "display": "Triple vessel disease of the heart"
+        } ],
+        "text": "3-Gefäß-KHK"
+      },
+      "subject": {
+        "reference": "urn:uuid:44b0ecc4-0ccc-40a8-8489-b721c2ad45e8",
+        "display": "Erika Mustermann"
+      },
+      "onsetDateTime": "2019-06-12",
+      "recordedDate": "2026-02-01",
+      "asserter": {
+        "extension": [ {
+          "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+          "valueCode": "unknown"
+        } ],
+        "display": "Befunder (Name unbekannt)"
+      },
+      "note": [ {
+        "text": "gut medikamentös therapierbar"
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:646682ea-6ca2-49bb-9a53-79630d1cd369",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "646682ea-6ca2-49bb-9a53-79630d1cd369",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Demenz bei Alzheimer-Krankheit, 2020 festgestellt, Befunder: unbekannt.</div>"
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "active",
+          "display": "Active"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed",
+          "display": "Confirmed"
+        } ]
+      },
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+          "code": "problem-list-item",
+          "display": "Problem List Item"
+        } ]
+      } ],
+      "severity": {
+        "extension": [ {
+          "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+          "valueCode": "unknown"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "26929004",
+          "display": "Alzheimer's disease"
+        } ],
+        "text": "Demenz bei Alzheimer-Krankheit"
+      },
+      "subject": {
+        "reference": "urn:uuid:44b0ecc4-0ccc-40a8-8489-b721c2ad45e8",
+        "display": "Erika Mustermann"
+      },
+      "onsetDateTime": "2020",
+      "asserter": {
+        "extension": [ {
+          "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+          "valueCode": "unknown"
+        } ],
+        "display": "Befunder (Name unbekannt)"
+      }
     }
   } ]
 }

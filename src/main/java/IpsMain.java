@@ -1,5 +1,4 @@
 import org.hl7.fhir.r4.model.*;
-
 import java.util.ArrayList;
 import java.util.List;
 
@@ -32,6 +31,7 @@ public class IpsMain {
         composition.setType(FhirSetup.concept("http://loinc.org", "60591-5", "Patient summary Document"));
         composition.setDateElement(new DateTimeType(doc.getBundle().getTimestamp()));
         composition.setTitle("Patient Summary – Erika Mustermann"); // Datum in den Titel?
+        IpsProblems.addSection(doc, composition, patientRef);
 
         FhirSetup.save(doc.getBundle(), "ips_bundle.json");
         System.out.println("Gespeichert: output/ips_bundle.json");
