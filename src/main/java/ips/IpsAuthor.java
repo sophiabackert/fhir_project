@@ -1,3 +1,6 @@
+package ips;
+
+import common.FhirSetup;
 import org.hl7.fhir.r4.model.HumanName;
 import org.hl7.fhir.r4.model.Practitioner;
 

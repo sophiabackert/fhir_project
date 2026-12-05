@@ -1,3 +1,6 @@
+package ersteschritte;
+
+import common.FhirSetup;
 import ca.uhn.fhir.rest.client.api.IGenericClient;
 import org.hl7.fhir.r4.model.Organization;
 import org.hl7.fhir.r4.model.Patient;

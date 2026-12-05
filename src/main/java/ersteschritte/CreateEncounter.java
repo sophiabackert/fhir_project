@@ -1,3 +1,6 @@
+package ersteschritte;
+
+import common.FhirSetup;
 import ca.uhn.fhir.rest.client.api.IGenericClient;
 import org.hl7.fhir.r4.model.Coding;
 import org.hl7.fhir.r4.model.DateTimeType;
@@ -54,6 +57,6 @@ public class CreateEncounter {
     /** Aufgabe 1.5: Geplanter stationärer Aufenthalt für die Geburt. */
     public static Encounter run(IGenericClient client, Patient patient, Organization station,
                                 PractitionerRole doctorRole, PractitionerRole nurseRole) throws IOException {
-        return FhirSetup.createAndSave(client, build(patient, station, doctorRole, nurseRole), "aufenthalt.json");
+        return FhirSetup.createAndSave(client, build(patient, station, doctorRole, nurseRole), "erste_schritte/aufenthalt.json");
     }
 }

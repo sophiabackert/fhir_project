@@ -1,3 +1,6 @@
+package ersteschritte;
+
+import common.FhirSetup;
 import ca.uhn.fhir.rest.client.api.IGenericClient;
 import org.hl7.fhir.r4.model.Resource;
 
@@ -15,9 +18,9 @@ import java.util.List;
 public class RefreshJsonFiles {
 
     private static final List<String> FILES = List.of(
-            "patient.json", "krankenhaus.json", "station.json",
-            "arzt.json", "arzt_rolle.json", "schwester.json", "schwester_rolle.json",
-            "aufenthalt.json");
+            "erste_schritte/patient.json", "erste_schritte/krankenhaus.json", "erste_schritte/station.json",
+            "erste_schritte/arzt.json", "erste_schritte/arzt_rolle.json", "erste_schritte/schwester.json", "erste_schritte/schwester_rolle.json",
+            "erste_schritte/aufenthalt.json");
 
     public static void run(IGenericClient client) throws IOException {
         for (String file : FILES) {

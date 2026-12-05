@@ -1,3 +1,6 @@
+package ersteschritte;
+
+import common.FhirSetup;
 import ca.uhn.fhir.rest.client.api.IGenericClient;
 import org.hl7.fhir.r4.model.DateType;
 import org.hl7.fhir.r4.model.Enumerations;
@@ -42,6 +45,6 @@ public class CreatePatient {
     /** Aufgabe 1.1: legt Antonie Grünlich an, lädt sie hoch, speichert patient.json. */
     public static Patient run(IGenericClient client) throws IOException {
         // speichert die Server-Fassung inkl. id und meta (versionId, lastUpdated, source)
-        return FhirSetup.createAndSave(client, build(), "patient.json");
+        return FhirSetup.createAndSave(client, build(), "erste_schritte/patient.json");
     }
 }

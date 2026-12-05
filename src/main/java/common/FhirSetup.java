@@ -1,3 +1,5 @@
+package common;
+
 import ca.uhn.fhir.context.FhirContext;
 import ca.uhn.fhir.rest.api.MethodOutcome;
 import ca.uhn.fhir.rest.api.PreferReturnEnum;
@@ -106,8 +108,9 @@ public class FhirSetup {
     /** Schreibt die Ressource als formatiertes JSON (fhir+json) in eine Datei. */
     public static void save(Resource resource, String filename) throws IOException {
         String json = CTX.newJsonParser().setPrettyPrint(true).encodeResourceToString(resource);
-        Files.createDirectories(OUTPUT_DIR);
-        Files.writeString(OUTPUT_DIR.resolve(filename), json, StandardCharsets.UTF_8);
+        Path path = OUTPUT_DIR.resolve(filename);
+        Files.createDirectories(path.getParent());
+        Files.writeString(path, json, StandardCharsets.UTF_8);
     }
 
     /** Narrative für Stellen, die keine DomainResource sind (z.B. Composition.section.text). */

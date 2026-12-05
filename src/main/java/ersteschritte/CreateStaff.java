@@ -1,3 +1,6 @@
+package ersteschritte;
+
+import common.FhirSetup;
 import ca.uhn.fhir.rest.client.api.IGenericClient;
 import org.hl7.fhir.r4.model.Enumerations;
 import org.hl7.fhir.r4.model.HumanName;
@@ -37,13 +40,13 @@ public class CreateStaff {
 
     /** Aufgabe 1.4: Arzt und Schwester auf der Geburtsstation anlegen. */
     public static Result run(IGenericClient client, Organization station) throws IOException {
-        Practitioner doctor = FhirSetup.createAndSave(client, buildDoctor(), "arzt.json");
+        Practitioner doctor = FhirSetup.createAndSave(client, buildDoctor(), "erste_schritte/arzt.json");
         PractitionerRole doctorRole = FhirSetup.createAndSave(client,
-                buildDoctorRole(doctor, station), "arzt_rolle.json");
+                buildDoctorRole(doctor, station), "erste_schritte/arzt_rolle.json");
 
-        Practitioner nurse = FhirSetup.createAndSave(client, buildNurse(), "schwester.json");
+        Practitioner nurse = FhirSetup.createAndSave(client, buildNurse(), "erste_schritte/schwester.json");
         PractitionerRole nurseRole = FhirSetup.createAndSave(client,
-                buildNurseRole(nurse, station), "schwester_rolle.json");
+                buildNurseRole(nurse, station), "erste_schritte/schwester_rolle.json");
 
         return new Result(doctor, doctorRole, nurse, nurseRole);
     }

@@ -1,3 +1,6 @@
+package ersteschritte;
+
+import common.FhirSetup;
 import ca.uhn.fhir.rest.api.SummaryEnum;
 import ca.uhn.fhir.rest.api.SearchTotalModeEnum;
 import ca.uhn.fhir.rest.client.api.IGenericClient;
@@ -54,8 +57,8 @@ public class ListPatientNames {
                     : null;
         }
 
-        Files.createDirectories(FhirSetup.OUTPUT_DIR);
-        Files.write(FhirSetup.OUTPUT_DIR.resolve("namensliste.txt"), names, StandardCharsets.UTF_8);
+        Files.createDirectories(FhirSetup.OUTPUT_DIR.resolve("erste_schritte"));
+        Files.write(FhirSetup.OUTPUT_DIR.resolve("erste_schritte").resolve("namensliste.txt"), names, StandardCharsets.UTF_8);
         System.out.println(names.size() + " Namen in namensliste.txt geschrieben, "
                 + skipped + " ohne Namen übersprungen, " + pages + " Seite(n).");
     }
