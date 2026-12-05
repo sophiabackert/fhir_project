@@ -5,15 +5,15 @@
   },
   "identifier": {
     "system": "urn:ietf:rfc:3986",
-    "value": "urn:uuid:9107f92c-7d3b-43a4-82fc-d8f7d34a532a"
+    "value": "urn:uuid:b55115ec-6592-40da-9fd7-fbb842e90754"
   },
   "type": "document",
-  "timestamp": "2026-12-05T16:34:58.041+01:00",
+  "timestamp": "2026-12-05T17:08:50.833+01:00",
   "entry": [ {
-    "fullUrl": "urn:uuid:f1f7dd5b-a2f9-4de4-aa00-81d921c7ce5c",
+    "fullUrl": "urn:uuid:6c907662-9528-436b-a1c8-ac9aacc41037",
     "resource": {
       "resourceType": "Composition",
-      "id": "f1f7dd5b-a2f9-4de4-aa00-81d921c7ce5c",
+      "id": "6c907662-9528-436b-a1c8-ac9aacc41037",
       "meta": {
         "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips" ]
       },
@@ -26,15 +26,15 @@
         } ]
       },
       "subject": {
-        "reference": "urn:uuid:fc435506-8683-4798-b1ca-1090a7c15be9",
+        "reference": "urn:uuid:0a14832e-9c1a-4bf6-91f6-1c124e92fb70",
         "display": "Erika Mustermann"
       },
-      "date": "2026-12-05T16:34:58+01:00",
+      "date": "2026-12-05T17:08:50+01:00",
       "author": [ {
-        "reference": "urn:uuid:7f3e3cab-a97f-4f94-a41b-4990600fba2e",
+        "reference": "urn:uuid:2478ef32-3c6a-45e8-9d6b-9e6decf828c5",
         "display": "Sophia Backert"
       }, {
-        "reference": "urn:uuid:51d66041-a83b-40d2-846a-883f4b931ce3",
+        "reference": "urn:uuid:139f2a4b-0713-4456-a2c6-57c4fcfdaa67",
         "display": "Amanda Kayserling"
       } ],
       "title": "Patient Summary – Erika Mustermann",
@@ -52,10 +52,10 @@
           "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>3-Gefäß-KHK, seit 01.02.2026, Schweregrad mild</li><li>Demenz bei Alzheimer-Krankheit, seit 2020</li></ul></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:c787ebdf-cc4a-47c9-a8a8-26d9286e7711",
+          "reference": "urn:uuid:c173a3ec-68e1-4ba7-bf22-33220a695279",
           "display": "3-Gefäß-KHK"
         }, {
-          "reference": "urn:uuid:373c3a31-1d88-409f-9840-53e1466dd9e4",
+          "reference": "urn:uuid:0020ed6f-0766-4d92-9b13-0816f364dbe4",
           "display": "Demenz bei Alzheimer-Krankheit"
         } ]
       }, {
@@ -72,13 +72,13 @@
           "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Gluten (keine weiteren Informationen)</li><li>Pistazien (keine weiteren Informationen)</li><li>Penicillin (vermutet, unbestätigt): Gesichtsschwellung und juckender Ausschlag unter Ampicillin/Sulbactam i.v., 2024-03; keine Anaphylaxie</li></ul></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:1d1041e5-ba4c-4a59-8acb-d0e8e2a43a31",
+          "reference": "urn:uuid:f13f75d5-97d2-4fb8-9589-c6c9524fe8d5",
           "display": "Gluten"
         }, {
-          "reference": "urn:uuid:17926a7a-723d-4699-bc5d-c259ede6a246",
+          "reference": "urn:uuid:dfbd7e8e-85a5-4bf8-82f6-594e77d11e73",
           "display": "Pistazien"
         }, {
-          "reference": "urn:uuid:a9480716-b4e4-4750-9803-1937bf49f74d",
+          "reference": "urn:uuid:292e8df1-8cec-4066-ac93-f94e55e7281d",
           "display": "Penicillin"
         } ]
       }, {
@@ -95,22 +95,42 @@
           "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>ASS 100 mg Tablette, 1-0-0</li><li>Ramipril 5 mg Tablette, 1-0-0</li><li>Metformin 500 mg Tablette, 1-0-1 zu den Mahlzeiten</li></ul><p>Stand: Medikationsplan des Hausarztes, 2026-10-01</p></div>"
         },
         "entry": [ {
-          "reference": "urn:uuid:cd07bb05-e7d7-4e3c-9c48-931a8c6d0eb8",
+          "reference": "urn:uuid:81a9f852-7c94-4f1a-a69c-64ed69513009",
           "display": "ASS 100 mg"
         }, {
-          "reference": "urn:uuid:1eadce4c-524a-48a5-84c5-cd8e7f1a871c",
+          "reference": "urn:uuid:f0dfa709-ef3c-449a-9a1a-9f55f2fb04be",
           "display": "Ramipril 5 mg"
         }, {
-          "reference": "urn:uuid:180e11de-bbfe-4463-beab-896c233d21de",
+          "reference": "urn:uuid:7fd180bf-8a94-4123-b4de-c1506b4b734a",
           "display": "Metformin 500 mg"
+        } ]
+      }, {
+        "title": "Immunizations",
+        "code": {
+          "coding": [ {
+            "system": "http://loinc.org",
+            "code": "11369-6",
+            "display": "History of Immunization note"
+          } ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>2026-10-14: Influenza-Hochdosis-Impfstoff Saison 2026/2027, Charge FLU2026-0815</li><li>2024-05-22: Pneumokokken-Konjugatimpfstoff PCV20, Charge PNE2024-4711</li></ul></div>"
+        },
+        "entry": [ {
+          "reference": "urn:uuid:adfc66f7-e72a-4070-9c55-6118f0ea923b",
+          "display": "Influenza-Impfung"
+        }, {
+          "reference": "urn:uuid:12665e33-771e-4e46-937d-1044b1b29f9a",
+          "display": "Pneumokokken-Impfung"
         } ]
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:fc435506-8683-4798-b1ca-1090a7c15be9",
+    "fullUrl": "urn:uuid:0a14832e-9c1a-4bf6-91f6-1c124e92fb70",
     "resource": {
       "resourceType": "Patient",
-      "id": "fc435506-8683-4798-b1ca-1090a7c15be9",
+      "id": "0a14832e-9c1a-4bf6-91f6-1c124e92fb70",
       "meta": {
         "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips" ]
       },
@@ -144,10 +164,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:7f3e3cab-a97f-4f94-a41b-4990600fba2e",
+    "fullUrl": "urn:uuid:2478ef32-3c6a-45e8-9d6b-9e6decf828c5",
     "resource": {
       "resourceType": "Practitioner",
-      "id": "7f3e3cab-a97f-4f94-a41b-4990600fba2e",
+      "id": "2478ef32-3c6a-45e8-9d6b-9e6decf828c5",
       "meta": {
         "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/Practitioner-uv-ips" ]
       },
@@ -162,10 +182,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:51d66041-a83b-40d2-846a-883f4b931ce3",
+    "fullUrl": "urn:uuid:139f2a4b-0713-4456-a2c6-57c4fcfdaa67",
     "resource": {
       "resourceType": "Practitioner",
-      "id": "51d66041-a83b-40d2-846a-883f4b931ce3",
+      "id": "139f2a4b-0713-4456-a2c6-57c4fcfdaa67",
       "meta": {
         "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/Practitioner-uv-ips" ]
       },
@@ -180,10 +200,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:c787ebdf-cc4a-47c9-a8a8-26d9286e7711",
+    "fullUrl": "urn:uuid:c173a3ec-68e1-4ba7-bf22-33220a695279",
     "resource": {
       "resourceType": "Condition",
-      "id": "c787ebdf-cc4a-47c9-a8a8-26d9286e7711",
+      "id": "c173a3ec-68e1-4ba7-bf22-33220a695279",
       "meta": {
         "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips" ]
       },
@@ -228,7 +248,7 @@
         "text": "3-Gefäß-KHK"
       },
       "subject": {
-        "reference": "urn:uuid:fc435506-8683-4798-b1ca-1090a7c15be9",
+        "reference": "urn:uuid:0a14832e-9c1a-4bf6-91f6-1c124e92fb70",
         "display": "Erika Mustermann"
       },
       "onsetDateTime": "2019-06-12",
@@ -245,10 +265,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:373c3a31-1d88-409f-9840-53e1466dd9e4",
+    "fullUrl": "urn:uuid:0020ed6f-0766-4d92-9b13-0816f364dbe4",
     "resource": {
       "resourceType": "Condition",
-      "id": "373c3a31-1d88-409f-9840-53e1466dd9e4",
+      "id": "0020ed6f-0766-4d92-9b13-0816f364dbe4",
       "meta": {
         "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips" ]
       },
@@ -292,7 +312,7 @@
         "text": "Demenz bei Alzheimer-Krankheit"
       },
       "subject": {
-        "reference": "urn:uuid:fc435506-8683-4798-b1ca-1090a7c15be9",
+        "reference": "urn:uuid:0a14832e-9c1a-4bf6-91f6-1c124e92fb70",
         "display": "Erika Mustermann"
       },
       "onsetDateTime": "2020",
@@ -305,10 +325,10 @@
       }
     }
   }, {
-    "fullUrl": "urn:uuid:1d1041e5-ba4c-4a59-8acb-d0e8e2a43a31",
+    "fullUrl": "urn:uuid:f13f75d5-97d2-4fb8-9589-c6c9524fe8d5",
     "resource": {
       "resourceType": "AllergyIntolerance",
-      "id": "1d1041e5-ba4c-4a59-8acb-d0e8e2a43a31",
+      "id": "f13f75d5-97d2-4fb8-9589-c6c9524fe8d5",
       "meta": {
         "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips" ]
       },
@@ -333,7 +353,7 @@
         "text": "Gluten"
       },
       "patient": {
-        "reference": "urn:uuid:fc435506-8683-4798-b1ca-1090a7c15be9",
+        "reference": "urn:uuid:0a14832e-9c1a-4bf6-91f6-1c124e92fb70",
         "display": "Erika Mustermann"
       },
       "note": [ {
@@ -341,10 +361,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:17926a7a-723d-4699-bc5d-c259ede6a246",
+    "fullUrl": "urn:uuid:dfbd7e8e-85a5-4bf8-82f6-594e77d11e73",
     "resource": {
       "resourceType": "AllergyIntolerance",
-      "id": "17926a7a-723d-4699-bc5d-c259ede6a246",
+      "id": "dfbd7e8e-85a5-4bf8-82f6-594e77d11e73",
       "meta": {
         "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips" ]
       },
@@ -369,7 +389,7 @@
         "text": "Pistazien"
       },
       "patient": {
-        "reference": "urn:uuid:fc435506-8683-4798-b1ca-1090a7c15be9",
+        "reference": "urn:uuid:0a14832e-9c1a-4bf6-91f6-1c124e92fb70",
         "display": "Erika Mustermann"
       },
       "note": [ {
@@ -377,10 +397,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:a9480716-b4e4-4750-9803-1937bf49f74d",
+    "fullUrl": "urn:uuid:292e8df1-8cec-4066-ac93-f94e55e7281d",
     "resource": {
       "resourceType": "AllergyIntolerance",
-      "id": "a9480716-b4e4-4750-9803-1937bf49f74d",
+      "id": "292e8df1-8cec-4066-ac93-f94e55e7281d",
       "meta": {
         "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips" ]
       },
@@ -414,7 +434,7 @@
         "text": "Penicillin (vermutete Allergie)"
       },
       "patient": {
-        "reference": "urn:uuid:fc435506-8683-4798-b1ca-1090a7c15be9",
+        "reference": "urn:uuid:0a14832e-9c1a-4bf6-91f6-1c124e92fb70",
         "display": "Erika Mustermann"
       },
       "onsetDateTime": "2024-03",
@@ -451,10 +471,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:afbc31c1-f331-454a-8764-4ab6a8e84d60",
+    "fullUrl": "urn:uuid:a0064746-030a-4d70-a7eb-5e14e35824c7",
     "resource": {
       "resourceType": "Medication",
-      "id": "afbc31c1-f331-454a-8764-4ab6a8e84d60",
+      "id": "a0064746-030a-4d70-a7eb-5e14e35824c7",
       "meta": {
         "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/Medication-uv-ips" ]
       },
@@ -501,10 +521,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:044aca86-b322-4336-8a9e-3c5a9201eee3",
+    "fullUrl": "urn:uuid:a1cad8ee-d833-4cde-89b3-a38046664b72",
     "resource": {
       "resourceType": "Medication",
-      "id": "044aca86-b322-4336-8a9e-3c5a9201eee3",
+      "id": "a1cad8ee-d833-4cde-89b3-a38046664b72",
       "meta": {
         "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/Medication-uv-ips" ]
       },
@@ -551,10 +571,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:90c67e44-9d88-43fb-9268-b9438b0da403",
+    "fullUrl": "urn:uuid:f65f62cf-37e3-4f36-ad7d-18bb54357e82",
     "resource": {
       "resourceType": "Medication",
-      "id": "90c67e44-9d88-43fb-9268-b9438b0da403",
+      "id": "f65f62cf-37e3-4f36-ad7d-18bb54357e82",
       "meta": {
         "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/Medication-uv-ips" ]
       },
@@ -601,10 +621,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:cd07bb05-e7d7-4e3c-9c48-931a8c6d0eb8",
+    "fullUrl": "urn:uuid:81a9f852-7c94-4f1a-a69c-64ed69513009",
     "resource": {
       "resourceType": "MedicationStatement",
-      "id": "cd07bb05-e7d7-4e3c-9c48-931a8c6d0eb8",
+      "id": "81a9f852-7c94-4f1a-a69c-64ed69513009",
       "meta": {
         "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips" ]
       },
@@ -614,11 +634,11 @@
       },
       "status": "active",
       "medicationReference": {
-        "reference": "urn:uuid:afbc31c1-f331-454a-8764-4ab6a8e84d60",
+        "reference": "urn:uuid:a0064746-030a-4d70-a7eb-5e14e35824c7",
         "display": "ASS 100 mg"
       },
       "subject": {
-        "reference": "urn:uuid:fc435506-8683-4798-b1ca-1090a7c15be9",
+        "reference": "urn:uuid:0a14832e-9c1a-4bf6-91f6-1c124e92fb70",
         "display": "Erika Mustermann"
       },
       "dateAsserted": "2026-10-01",
@@ -645,10 +665,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:1eadce4c-524a-48a5-84c5-cd8e7f1a871c",
+    "fullUrl": "urn:uuid:f0dfa709-ef3c-449a-9a1a-9f55f2fb04be",
     "resource": {
       "resourceType": "MedicationStatement",
-      "id": "1eadce4c-524a-48a5-84c5-cd8e7f1a871c",
+      "id": "f0dfa709-ef3c-449a-9a1a-9f55f2fb04be",
       "meta": {
         "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips" ]
       },
@@ -658,11 +678,11 @@
       },
       "status": "active",
       "medicationReference": {
-        "reference": "urn:uuid:044aca86-b322-4336-8a9e-3c5a9201eee3",
+        "reference": "urn:uuid:a1cad8ee-d833-4cde-89b3-a38046664b72",
         "display": "Ramipril 5 mg"
       },
       "subject": {
-        "reference": "urn:uuid:fc435506-8683-4798-b1ca-1090a7c15be9",
+        "reference": "urn:uuid:0a14832e-9c1a-4bf6-91f6-1c124e92fb70",
         "display": "Erika Mustermann"
       },
       "dateAsserted": "2026-10-01",
@@ -689,10 +709,10 @@
       } ]
     }
   }, {
-    "fullUrl": "urn:uuid:180e11de-bbfe-4463-beab-896c233d21de",
+    "fullUrl": "urn:uuid:7fd180bf-8a94-4123-b4de-c1506b4b734a",
     "resource": {
       "resourceType": "MedicationStatement",
-      "id": "180e11de-bbfe-4463-beab-896c233d21de",
+      "id": "7fd180bf-8a94-4123-b4de-c1506b4b734a",
       "meta": {
         "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips" ]
       },
@@ -702,11 +722,11 @@
       },
       "status": "active",
       "medicationReference": {
-        "reference": "urn:uuid:90c67e44-9d88-43fb-9268-b9438b0da403",
+        "reference": "urn:uuid:f65f62cf-37e3-4f36-ad7d-18bb54357e82",
         "display": "Metformin 500 mg"
       },
       "subject": {
-        "reference": "urn:uuid:fc435506-8683-4798-b1ca-1090a7c15be9",
+        "reference": "urn:uuid:0a14832e-9c1a-4bf6-91f6-1c124e92fb70",
         "display": "Erika Mustermann"
       },
       "dateAsserted": "2026-10-01",
@@ -747,6 +767,85 @@
             "unit": "Tablette"
           }
         } ]
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:adfc66f7-e72a-4070-9c55-6118f0ea923b",
+    "resource": {
+      "resourceType": "Immunization",
+      "id": "adfc66f7-e72a-4070-9c55-6118f0ea923b",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Influenza-Hochdosis-Impfstoff, Saison 2026/2027, am 14.10.2026, Charge FLU2026-0815</div>"
+      },
+      "status": "completed",
+      "vaccineCode": {
+        "coding": [ {
+          "system": "http://www.whocc.no/atc",
+          "code": "J07BB",
+          "display": "Influenza vaccines"
+        } ],
+        "text": "Influenza-Hochdosis-Impfstoff, Saison 2026/2027"
+      },
+      "patient": {
+        "reference": "urn:uuid:0a14832e-9c1a-4bf6-91f6-1c124e92fb70",
+        "display": "Erika Mustermann"
+      },
+      "occurrenceDateTime": "2026-10-14",
+      "lotNumber": "FLU2026-0815",
+      "protocolApplied": [ {
+        "series": "Saison 2026/2027",
+        "targetDisease": [ {
+          "coding": [ {
+            "system": "http://snomed.info/sct",
+            "code": "6142004",
+            "display": "Influenza (disorder)"
+          } ]
+        } ],
+        "doseNumberString": "unbekannt"
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:12665e33-771e-4e46-937d-1044b1b29f9a",
+    "resource": {
+      "resourceType": "Immunization",
+      "id": "12665e33-771e-4e46-937d-1044b1b29f9a",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Pneumokokken-Konjugatimpfstoff PCV20, am 22.05.2024, Charge PNE2024-4711, einmalige Impfung</div>"
+      },
+      "status": "completed",
+      "vaccineCode": {
+        "coding": [ {
+          "system": "http://www.whocc.no/atc",
+          "code": "J07AL",
+          "display": "Pneumococcal vaccines"
+        } ],
+        "text": "Pneumokokken-Konjugatimpfstoff PCV20"
+      },
+      "patient": {
+        "reference": "urn:uuid:0a14832e-9c1a-4bf6-91f6-1c124e92fb70",
+        "display": "Erika Mustermann"
+      },
+      "occurrenceDateTime": "2024-05-22",
+      "lotNumber": "PNE2024-4711",
+      "protocolApplied": [ {
+        "series": "Einmalimpfung",
+        "targetDisease": [ {
+          "coding": [ {
+            "system": "http://snomed.info/sct",
+            "code": "16814004",
+            "display": "Pneumococcal infectious disease (disorder)"
+          } ]
+        } ],
+        "doseNumberPositiveInt": 1,
+        "seriesDosesPositiveInt": 1
       } ]
     }
   } ]

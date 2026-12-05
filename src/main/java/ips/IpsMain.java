@@ -70,6 +70,16 @@ public class IpsMain {
                         + "<p>Stand: Medikationsplan des Hausarztes, 2026-10-01</p>",
                 medRefs);
 
+        List<Reference> immunizationRefs = new ArrayList<>();
+        immunizationRefs.add(doc.add(IpsImmunization.influenza(patientRef), "Immunization-uv-ips", "Influenza-Impfung"));
+        immunizationRefs.add(doc.add(IpsImmunization.pneumokokken(patientRef), "Immunization-uv-ips", "Pneumokokken-Impfung"));
+
+        addSection(composition, "Immunizations", "11369-6",
+                "History of Immunization note",
+                "<ul><li>2026-10-14: Influenza-Hochdosis-Impfstoff Saison 2026/2027, Charge FLU2026-0815</li>"
+                        + "<li>2024-05-22: Pneumokokken-Konjugatimpfstoff PCV20, Charge PNE2024-4711</li></ul>",
+                immunizationRefs);
+
         FhirSetup.save(doc.getBundle(), "ips_bundle.json");
         System.out.println("Gespeichert: output/ips_bundle.json");
     }
