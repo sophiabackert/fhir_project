@@ -44,8 +44,9 @@ public class IpsProblems {
         //Befunder ist nicht namentlich bekannt
         c.getAsserter().setDisplay("Befunder (Name unbekannt)")
                 .addExtension(new Extension(
-                DAR_URL,
-                new CodeType("unknown")));
+                    DAR_URL,
+                    new CodeType("unknown")
+                ));
 
         FhirSetup.setText(c, "3-Gefäß-KHK, aktiv, bestätigt. Seit 12.06.2019, erneut befundet/therapiert am 01.02.2026, "
                 + "Schweregrad: mild (subjektive Einschätzung des Befunders, gut medikamentös therapierbar). "

@@ -35,7 +35,8 @@ public class IpsMain {
         composition.setType(FhirSetup.concept("http://loinc.org", "60591-5", "Patient summary Document"));
         composition.setDateElement(new DateTimeType(doc.getBundle().getTimestamp()));
         composition.setTitle("Patient Summary – Erika Mustermann"); // Datum in den Titel?
-        IpsProblems.addSection(doc, composition, patientRef);
+        IpsProblems.addSection(doc, composition, patientRef); //Section Problems
+        IpsResults.addSection(doc, composition, patientRef); //Section Laborergebnisse
 
         List<Reference> allergyRefs = new ArrayList<>();
         allergyRefs.add(doc.add(IpsAllergies.gluten(patientRef), "AllergyIntolerance-uv-ips", "Gluten"));
