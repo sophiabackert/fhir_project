@@ -1,0 +1,1260 @@
+{
+  "resourceType": "Bundle",
+  "meta": {
+    "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips" ]
+  },
+  "identifier": {
+    "system": "urn:ietf:rfc:3986",
+    "value": "urn:uuid:232282b9-6b6a-4800-a5cc-44e070fe9c71"
+  },
+  "type": "document",
+  "timestamp": "2026-12-06T20:38:58.839+01:00",
+  "entry": [ {
+    "fullUrl": "urn:uuid:3b625273-ef12-4d8c-bd20-2ec9e6438a0a",
+    "resource": {
+      "resourceType": "Composition",
+      "id": "3b625273-ef12-4d8c-bd20-2ec9e6438a0a",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Patient Summary für Erika Mustermann (geb. 01.01.1950), erstellt von Sophia Backert, Amanda Kayserling. Enthält: aktuelle Probleme, Laborergebnisse, Allergien und Intoleranzen, aktuelle Medikation, Impfungen, durchgeführte Prozeduren und vergangene Diagnosen.</div>"
+      },
+      "status": "final",
+      "type": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "60591-5",
+          "display": "Patient summary Document"
+        } ]
+      },
+      "subject": {
+        "reference": "urn:uuid:46f46f88-153a-47cd-864a-20ae6271e306",
+        "display": "Erika Mustermann"
+      },
+      "date": "2026-12-06T20:38:58+01:00",
+      "author": [ {
+        "reference": "urn:uuid:9ee79597-28f6-46d7-9f53-da475c4190b0",
+        "display": "Sophia Backert"
+      }, {
+        "reference": "urn:uuid:9b487f8a-b039-465c-9b60-1bb9098a3292",
+        "display": "Amanda Kayserling"
+      } ],
+      "title": "Patient Summary – Erika Mustermann",
+      "section": [ {
+        "title": "Aktuelle Probleme",
+        "code": {
+          "coding": [ {
+            "system": "http://loinc.org",
+            "code": "11450-4",
+            "display": "Problem list - Reported"
+          } ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>3-Gefäß-KHK, bekannt seit 2019 (Koronarangiographie), befundet und therapiert seit 01.02.2026, Schweregrad mild</li><li>Demenz bei Alzheimer-Krankheit, seit 2020</li></ul></div>"
+        },
+        "entry": [ {
+          "reference": "urn:uuid:d00a65da-0c42-4e70-b10c-86942d636a99",
+          "display": "3-Gefäß-KHK"
+        }, {
+          "reference": "urn:uuid:aad96f6d-8ebe-4d26-95d6-56e05b12fb0a",
+          "display": "Demenz bei Alzheimer-Krankheit"
+        } ]
+      }, {
+        "title": "Laborergebnisse",
+        "code": {
+          "coding": [ {
+            "system": "http://loinc.org",
+            "code": "30954-2",
+            "display": "Relevant diagnostic tests/laboratory data Note"
+          } ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><thead><tr><th>Untersuchung</th><th>Datum</th><th>Wert</th><th>Referenzbereich</th><th>Bewertung</th></tr></thead><tbody><tr><td>eGFR (CKD-EPI, aus Kreatinin im Blut)</td><td>08.10.2026</td><td>58 mL/min/1,73 m^2</td><td>&gt; 60 mL/min/1,73 m^2</td><td>leicht erniedrigt</td></tr></tbody></table></div>"
+        },
+        "entry": [ {
+          "reference": "urn:uuid:19baf16c-3db6-4171-a070-87a9a7acb121",
+          "display": "eGFR Results"
+        } ]
+      }, {
+        "title": "Allergien und Intoleranzen",
+        "code": {
+          "coding": [ {
+            "system": "http://loinc.org",
+            "code": "48765-2",
+            "display": "Allergies and adverse reactions Document"
+          } ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Gluten (keine weiteren Informationen)</li><li>Pistazien (keine weiteren Informationen)</li><li>Penicillin (vermutet, unbestätigt): Gesichtsschwellung und juckender Ausschlag unter Ampicillin/Sulbactam i.v., 2024-03; keine Anaphylaxie</li></ul></div>"
+        },
+        "entry": [ {
+          "reference": "urn:uuid:b513faeb-8c4f-4027-8e89-ee74a2477fc9",
+          "display": "Gluten"
+        }, {
+          "reference": "urn:uuid:0d17e62f-e492-403d-8b03-43fd8ee059bd",
+          "display": "Pistazien"
+        }, {
+          "reference": "urn:uuid:10a85d66-d6b4-42e9-b196-4c9502ccd23e",
+          "display": "Penicillin"
+        } ]
+      }, {
+        "title": "Aktuelle Medikation",
+        "code": {
+          "coding": [ {
+            "system": "http://loinc.org",
+            "code": "10160-0",
+            "display": "History of Medication use Narrative"
+          } ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>ASS 100 mg Tablette, 1-0-0</li><li>Ramipril 5 mg Tablette, 1-0-0</li><li>Metformin 500 mg Tablette, 1-0-1 zu den Mahlzeiten</li></ul><p>Stand: Medikationsplan des Hausarztes, 2026-10-01</p></div>"
+        },
+        "entry": [ {
+          "reference": "urn:uuid:f0b2e016-ffa3-40b4-b3f5-d84c595c1231",
+          "display": "ASS 100 mg"
+        }, {
+          "reference": "urn:uuid:add2488a-5eba-4424-82cc-18af8fb31d82",
+          "display": "Ramipril 5 mg"
+        }, {
+          "reference": "urn:uuid:bb690e04-e230-49b3-8459-903390158b82",
+          "display": "Metformin 500 mg"
+        } ]
+      }, {
+        "title": "Impfungen",
+        "code": {
+          "coding": [ {
+            "system": "http://loinc.org",
+            "code": "11369-6",
+            "display": "History of Immunization note"
+          } ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>2026-10-14: Influenza-Hochdosis-Impfstoff Saison 2026/2027, Charge FLU2026-0815</li><li>2024-05-22: Pneumokokken-Konjugatimpfstoff PCV20, Charge PNE2024-4711</li></ul></div>"
+        },
+        "entry": [ {
+          "reference": "urn:uuid:083cf2f6-14c7-4176-bb2a-afc7b77ffb71",
+          "display": "Influenza-Impfung"
+        }, {
+          "reference": "urn:uuid:c8d40387-8f11-43c8-9d25-8d025a4c0f43",
+          "display": "Pneumokokken-Impfung"
+        } ]
+      }, {
+        "title": "Durchgeführte Prozeduren",
+        "code": {
+          "coding": [ {
+            "system": "http://loinc.org",
+            "code": "47519-4",
+            "display": "History of Procedures Document"
+          } ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>2024-03-01: Hüftgelenkersatz links (TEP), UKSH Campus Lübeck; Komplikation: postoperative Pneumonie</li><li>2019-06-12: Koronarangiographie; Verengungen in allen drei Herzkranzgefäßen</li></ul></div>"
+        },
+        "entry": [ {
+          "reference": "urn:uuid:71d07661-a100-423b-a0f4-fcce2fe70499",
+          "display": "Hüftgelenkersatz links"
+        }, {
+          "reference": "urn:uuid:dd862a29-1bd3-43e7-b8dd-cb1d18d744cd",
+          "display": "Koronarangiographie"
+        } ]
+      }, {
+        "title": "Medizinprodukte",
+        "code": {
+          "coding": [ {
+            "system": "http://loinc.org",
+            "code": "46264-8",
+            "display": "History of medical device use"
+          } ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Künstliches Hüftgelenk links seit 2024-03-01 (Hersteller/Modell unbekannt)</li></ul></div>"
+        },
+        "entry": [ {
+          "reference": "urn:uuid:36ad9748-8455-4e6a-af93-119bfece2960",
+          "display": "Künstliches Hüftgelenk links"
+        } ]
+      }, {
+        "title": "Vergangene Diagnosen",
+        "code": {
+          "coding": [ {
+            "system": "http://loinc.org",
+            "code": "11348-0",
+            "display": "History of Past illness note"
+          } ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Z. n. TEP linkes Hüftgelenk (2024-03-01) nach Sturz mit Schenkelhalsfraktur</li><li>Z. n. postoperativer Pneumonie nach TEP</li></ul></div>"
+        },
+        "entry": [ {
+          "reference": "urn:uuid:11d4d10a-fb9d-467d-8d83-be85f6952ee7",
+          "display": "Z. n. TEP linkes Hüftgelenk"
+        }, {
+          "reference": "urn:uuid:cdb199ab-2c24-4dee-9bad-912eaa1b3f9a",
+          "display": "Postoperative Pneumonie"
+        } ]
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:46f46f88-153a-47cd-864a-20ae6271e306",
+    "resource": {
+      "resourceType": "Patient",
+      "id": "46f46f88-153a-47cd-864a-20ae6271e306",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Erika Mustermann (geb. Beispielfrau), geboren am 01.01.1950 in Musterstadt, weiblich, wohnhaft in der Musterstraße 123, 23562 Lübeck, Deutschland</div>"
+      },
+      "extension": [ {
+        "url": "http://hl7.org/fhir/StructureDefinition/patient-birthPlace",
+        "valueAddress": {
+          "city": "Musterstadt"
+        }
+      } ],
+      "name": [ {
+        "use": "official",
+        "family": "Mustermann",
+        "given": [ "Erika" ]
+      }, {
+        "use": "maiden",
+        "family": "Beispielfrau"
+      } ],
+      "gender": "female",
+      "birthDate": "1950-01-01",
+      "address": [ {
+        "use": "home",
+        "text": "Musterstraße 123, 23562 Lübeck, Deutschland",
+        "line": [ "Musterstraße 123" ],
+        "city": "Lübeck",
+        "postalCode": "23562",
+        "country": "DEU"
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:9ee79597-28f6-46d7-9f53-da475c4190b0",
+    "resource": {
+      "resourceType": "Practitioner",
+      "id": "9ee79597-28f6-46d7-9f53-da475c4190b0",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/Practitioner-uv-ips" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Sophia Backert (Autoren der Patient Summary)</div>"
+      },
+      "name": [ {
+        "use": "official",
+        "family": "Backert",
+        "given": [ "Sophia" ]
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:9b487f8a-b039-465c-9b60-1bb9098a3292",
+    "resource": {
+      "resourceType": "Practitioner",
+      "id": "9b487f8a-b039-465c-9b60-1bb9098a3292",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/Practitioner-uv-ips" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Amanda Kayserling (Autoren der Patient Summary)</div>"
+      },
+      "name": [ {
+        "use": "official",
+        "family": "Kayserling",
+        "given": [ "Amanda" ]
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:d00a65da-0c42-4e70-b10c-86942d636a99",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "d00a65da-0c42-4e70-b10c-86942d636a99",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">3-Gefäß-KHK, aktiv, bestätigt. Seit 12.06.2019, erneut befundet/therapiert am 01.02.2026, Schweregrad: mild (subjektive Einschätzung des Befunders, gut medikamentös therapierbar). Befunder: unbekannt.</div>"
+      },
+      "extension": [ {
+        "url": "http://hl7.org/fhir/StructureDefinition/condition-assertedDate",
+        "valueDateTime": "2026-02-01"
+      } ],
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "active",
+          "display": "Active"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed",
+          "display": "Confirmed"
+        } ]
+      },
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+          "code": "problem-list-item",
+          "display": "Problem List Item"
+        } ]
+      } ],
+      "severity": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "255604002",
+          "display": "Mild"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "233817007",
+          "display": "Triple vessel disease of the heart"
+        } ],
+        "text": "3-Gefäß-KHK"
+      },
+      "subject": {
+        "reference": "urn:uuid:46f46f88-153a-47cd-864a-20ae6271e306",
+        "display": "Erika Mustermann"
+      },
+      "onsetDateTime": "2019-06-12",
+      "asserter": {
+        "extension": [ {
+          "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+          "valueCode": "unknown"
+        } ],
+        "display": "Befunder (Name unbekannt)"
+      },
+      "note": [ {
+        "text": "gut medikamentös therapierbar"
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:aad96f6d-8ebe-4d26-95d6-56e05b12fb0a",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "aad96f6d-8ebe-4d26-95d6-56e05b12fb0a",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Demenz bei Alzheimer-Krankheit, 2020 festgestellt, Befunder: unbekannt.</div>"
+      },
+      "extension": [ {
+        "url": "http://hl7.org/fhir/StructureDefinition/condition-assertedDate",
+        "valueDateTime": "2020"
+      } ],
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "active",
+          "display": "Active"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed",
+          "display": "Confirmed"
+        } ]
+      },
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+          "code": "problem-list-item",
+          "display": "Problem List Item"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "26929004",
+          "display": "Alzheimer's disease"
+        } ],
+        "text": "Demenz bei Alzheimer-Krankheit"
+      },
+      "subject": {
+        "reference": "urn:uuid:46f46f88-153a-47cd-864a-20ae6271e306",
+        "display": "Erika Mustermann"
+      },
+      "asserter": {
+        "extension": [ {
+          "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+          "valueCode": "unknown"
+        } ],
+        "display": "Befunder (Name unbekannt)"
+      }
+    }
+  }, {
+    "fullUrl": "urn:uuid:19baf16c-3db6-4171-a070-87a9a7acb121",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "19baf16c-3db6-4171-a070-87a9a7acb121",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">eGFR 58 mL/min/1,73 m^2 (08.10.2026), Referenz &gt; 60, leicht erniedrigt.</div>"
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "62238-1",
+          "display": "Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI)/1.73 sq M"
+        } ],
+        "text": "eGFR (CKD-EPI)"
+      },
+      "subject": {
+        "reference": "urn:uuid:46f46f88-153a-47cd-864a-20ae6271e306",
+        "display": "Erika Mustermann"
+      },
+      "effectiveDateTime": "2026-10-08",
+      "performer": [ {
+        "extension": [ {
+          "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+          "valueCode": "unknown"
+        } ],
+        "display": "Labor (Name unbekannt)"
+      } ],
+      "valueQuantity": {
+        "value": 58,
+        "unit": "mL/min/{1.73_m2}",
+        "system": "http://unitsofmeasure.org",
+        "code": "mL/min/{1.73_m2}"
+      },
+      "interpretation": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+          "code": "L",
+          "display": "Low"
+        } ],
+        "text": "leicht erniedrigt"
+      } ],
+      "note": [ {
+        "text": "Berechnet nach CKD-EPI-Formel aus dem Kreatinin im Blut; Kreatininwert nicht bekannt."
+      } ],
+      "referenceRange": [ {
+        "low": {
+          "value": 60,
+          "unit": "mL/min/{1.73_m2}",
+          "system": "http://unitsofmeasure.org",
+          "code": "mL/min/{1.73_m2}"
+        },
+        "text": "> 60 mL/min/1.73m^2"
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:b513faeb-8c4f-4027-8e89-ee74a2477fc9",
+    "resource": {
+      "resourceType": "AllergyIntolerance",
+      "id": "b513faeb-8c4f-4027-8e89-ee74a2477fc9",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Gluten (keine weiteren Informationen bekannt)</div>"
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+          "code": "active",
+          "display": "Active"
+        } ]
+      },
+      "category": [ "food" ],
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "89811004",
+          "display": "Gluten (substance)"
+        } ],
+        "text": "Gluten"
+      },
+      "patient": {
+        "reference": "urn:uuid:46f46f88-153a-47cd-864a-20ae6271e306",
+        "display": "Erika Mustermann"
+      },
+      "note": [ {
+        "text": "Keine weiteren Informationen bekannt."
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:0d17e62f-e492-403d-8b03-43fd8ee059bd",
+    "resource": {
+      "resourceType": "AllergyIntolerance",
+      "id": "0d17e62f-e492-403d-8b03-43fd8ee059bd",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Pistazien (keine weiteren Informationen bekannt)</div>"
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+          "code": "active",
+          "display": "Active"
+        } ]
+      },
+      "category": [ "food" ],
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "227512001",
+          "display": "Pistachio nut (substance)"
+        } ],
+        "text": "Pistazien"
+      },
+      "patient": {
+        "reference": "urn:uuid:46f46f88-153a-47cd-864a-20ae6271e306",
+        "display": "Erika Mustermann"
+      },
+      "note": [ {
+        "text": "Keine weiteren Informationen bekannt."
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:10a85d66-d6b4-42e9-b196-4c9502ccd23e",
+    "resource": {
+      "resourceType": "AllergyIntolerance",
+      "id": "10a85d66-d6b4-42e9-b196-4c9502ccd23e",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Vermutete Penicillin-Allergie (unbestätigt), 2024-03: Gesichtsschwellung und juckender Ausschlag unter Ampicillin/Sulbactam; keine Anaphylaxie</div>"
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+          "code": "active",
+          "display": "Active"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+          "code": "unconfirmed",
+          "display": "Unconfirmed"
+        } ]
+      },
+      "type": "allergy",
+      "category": [ "medication" ],
+      "criticality": "low",
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "764146007",
+          "display": "Substance with penicillin structure (substance)"
+        } ],
+        "text": "Penicillin (vermutete Allergie)"
+      },
+      "patient": {
+        "reference": "urn:uuid:46f46f88-153a-47cd-864a-20ae6271e306",
+        "display": "Erika Mustermann"
+      },
+      "onsetDateTime": "2024-03",
+      "note": [ {
+        "text": "Aufgetreten unter Ampicillin/Sulbactam i.v. zur Behandlung der postoperativen Pneumonie nach TEP. Keine Atemnot, kein Kreislaufabfall, keine Anaphylaxie. Weiterbehandlung der Pneumonie mit Levofloxacin."
+      } ],
+      "reaction": [ {
+        "substance": {
+          "coding": [ {
+            "system": "http://www.whocc.no/atc",
+            "code": "J01CR01",
+            "display": "ampicillin and beta-lactamase inhibitor"
+          } ],
+          "text": "Ampicillin/Sulbactam i.v."
+        },
+        "manifestation": [ {
+          "coding": [ {
+            "system": "http://snomed.info/sct",
+            "code": "278528006",
+            "display": "Facial swelling (finding)"
+          } ],
+          "text": "Schwellung im Gesicht (Lippen, Augenlider)"
+        }, {
+          "coding": [ {
+            "system": "http://snomed.info/sct",
+            "code": "1264021005",
+            "display": "Eruption of skin of face (disorder)"
+          } ],
+          "text": "Juckender Ausschlag an Gesicht und Hals"
+        } ],
+        "description": "Reaktion am 2. Behandlungstag der i.v.-Therapie",
+        "onset": "2024-03",
+        "severity": "moderate"
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:749e3657-a4c6-4e2b-9539-a4fdb3ceaccf",
+    "resource": {
+      "resourceType": "Medication",
+      "id": "749e3657-a4c6-4e2b-9539-a4fdb3ceaccf",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/Medication-uv-ips" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">ASS 100 mg Tablette</div>"
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "387458008",
+          "display": "Aspirin (substance)"
+        } ],
+        "text": "ASS 100 mg Tablette"
+      },
+      "form": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "46992007",
+          "display": "Pill (basic dose form)"
+        } ]
+      },
+      "ingredient": [ {
+        "itemCodeableConcept": {
+          "coding": [ {
+            "system": "http://snomed.info/sct",
+            "code": "387458008",
+            "display": "Aspirin (substance)"
+          } ],
+          "text": "ASS 100 mg Tablette"
+        },
+        "strength": {
+          "numerator": {
+            "value": 100.0,
+            "unit": "mg",
+            "system": "http://unitsofmeasure.org",
+            "code": "mg"
+          },
+          "denominator": {
+            "value": 1,
+            "unit": "Tablette"
+          }
+        }
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:23cad5e3-74fb-4ead-9680-3481d681a177",
+    "resource": {
+      "resourceType": "Medication",
+      "id": "23cad5e3-74fb-4ead-9680-3481d681a177",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/Medication-uv-ips" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Ramipril 5 mg Tablette</div>"
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "386872004",
+          "display": "Ramipril (substance)"
+        } ],
+        "text": "Ramipril 5 mg Tablette"
+      },
+      "form": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "46992007",
+          "display": "Pill (basic dose form)"
+        } ]
+      },
+      "ingredient": [ {
+        "itemCodeableConcept": {
+          "coding": [ {
+            "system": "http://snomed.info/sct",
+            "code": "386872004",
+            "display": "Ramipril (substance)"
+          } ],
+          "text": "Ramipril 5 mg Tablette"
+        },
+        "strength": {
+          "numerator": {
+            "value": 5.0,
+            "unit": "mg",
+            "system": "http://unitsofmeasure.org",
+            "code": "mg"
+          },
+          "denominator": {
+            "value": 1,
+            "unit": "Tablette"
+          }
+        }
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:ef5c92a9-c746-489e-a3af-7ab838d3fd97",
+    "resource": {
+      "resourceType": "Medication",
+      "id": "ef5c92a9-c746-489e-a3af-7ab838d3fd97",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/Medication-uv-ips" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Metformin 500 mg Tablette</div>"
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "372567009",
+          "display": "Metformin (substance)"
+        } ],
+        "text": "Metformin 500 mg Tablette"
+      },
+      "form": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "46992007",
+          "display": "Pill (basic dose form)"
+        } ]
+      },
+      "ingredient": [ {
+        "itemCodeableConcept": {
+          "coding": [ {
+            "system": "http://snomed.info/sct",
+            "code": "372567009",
+            "display": "Metformin (substance)"
+          } ],
+          "text": "Metformin 500 mg Tablette"
+        },
+        "strength": {
+          "numerator": {
+            "value": 500.0,
+            "unit": "mg",
+            "system": "http://unitsofmeasure.org",
+            "code": "mg"
+          },
+          "denominator": {
+            "value": 1,
+            "unit": "Tablette"
+          }
+        }
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:f0b2e016-ffa3-40b4-b3f5-d84c595c1231",
+    "resource": {
+      "resourceType": "MedicationStatement",
+      "id": "f0b2e016-ffa3-40b4-b3f5-d84c595c1231",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">ASS 100 mg, 1-0-0</div>"
+      },
+      "status": "active",
+      "medicationReference": {
+        "reference": "urn:uuid:749e3657-a4c6-4e2b-9539-a4fdb3ceaccf",
+        "display": "ASS 100 mg"
+      },
+      "subject": {
+        "reference": "urn:uuid:46f46f88-153a-47cd-864a-20ae6271e306",
+        "display": "Erika Mustermann"
+      },
+      "_effectiveDateTime": {
+        "extension": [ {
+          "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+          "valueCode": "unknown"
+        } ]
+      },
+      "dateAsserted": "2026-10-01",
+      "note": [ {
+        "text": "Quelle: Medikationsplan des Hausarztes, Stand 2026-10-01"
+      } ],
+      "dosage": [ {
+        "sequence": 1,
+        "text": "1-0-0: 1 Tablette morgens",
+        "timing": {
+          "repeat": {
+            "frequency": 1,
+            "period": 1,
+            "periodUnit": "d",
+            "when": [ "MORN" ]
+          }
+        },
+        "doseAndRate": [ {
+          "doseQuantity": {
+            "value": 1,
+            "unit": "Tablette"
+          }
+        } ]
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:add2488a-5eba-4424-82cc-18af8fb31d82",
+    "resource": {
+      "resourceType": "MedicationStatement",
+      "id": "add2488a-5eba-4424-82cc-18af8fb31d82",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Ramipril 5 mg, 1-0-0</div>"
+      },
+      "status": "active",
+      "medicationReference": {
+        "reference": "urn:uuid:23cad5e3-74fb-4ead-9680-3481d681a177",
+        "display": "Ramipril 5 mg"
+      },
+      "subject": {
+        "reference": "urn:uuid:46f46f88-153a-47cd-864a-20ae6271e306",
+        "display": "Erika Mustermann"
+      },
+      "_effectiveDateTime": {
+        "extension": [ {
+          "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+          "valueCode": "unknown"
+        } ]
+      },
+      "dateAsserted": "2026-10-01",
+      "note": [ {
+        "text": "Quelle: Medikationsplan des Hausarztes, Stand 2026-10-01"
+      } ],
+      "dosage": [ {
+        "sequence": 1,
+        "text": "1-0-0: 1 Tablette morgens",
+        "timing": {
+          "repeat": {
+            "frequency": 1,
+            "period": 1,
+            "periodUnit": "d",
+            "when": [ "MORN" ]
+          }
+        },
+        "doseAndRate": [ {
+          "doseQuantity": {
+            "value": 1,
+            "unit": "Tablette"
+          }
+        } ]
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:bb690e04-e230-49b3-8459-903390158b82",
+    "resource": {
+      "resourceType": "MedicationStatement",
+      "id": "bb690e04-e230-49b3-8459-903390158b82",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Metformin 500 mg, 1-0-1 zu den Mahlzeiten</div>"
+      },
+      "status": "active",
+      "medicationReference": {
+        "reference": "urn:uuid:ef5c92a9-c746-489e-a3af-7ab838d3fd97",
+        "display": "Metformin 500 mg"
+      },
+      "subject": {
+        "reference": "urn:uuid:46f46f88-153a-47cd-864a-20ae6271e306",
+        "display": "Erika Mustermann"
+      },
+      "_effectiveDateTime": {
+        "extension": [ {
+          "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+          "valueCode": "unknown"
+        } ]
+      },
+      "dateAsserted": "2026-10-01",
+      "note": [ {
+        "text": "Quelle: Medikationsplan des Hausarztes, Stand 2026-10-01"
+      } ],
+      "dosage": [ {
+        "sequence": 1,
+        "text": "1-0-1: 1 Tablette morgens zum Frühstück",
+        "timing": {
+          "repeat": {
+            "frequency": 1,
+            "period": 1,
+            "periodUnit": "d",
+            "when": [ "CM" ]
+          }
+        },
+        "doseAndRate": [ {
+          "doseQuantity": {
+            "value": 1,
+            "unit": "Tablette"
+          }
+        } ]
+      }, {
+        "sequence": 2,
+        "text": "1-0-1: 1 Tablette abends zum Abendessen",
+        "timing": {
+          "repeat": {
+            "frequency": 1,
+            "period": 1,
+            "periodUnit": "d",
+            "when": [ "CV" ]
+          }
+        },
+        "doseAndRate": [ {
+          "doseQuantity": {
+            "value": 1,
+            "unit": "Tablette"
+          }
+        } ]
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:083cf2f6-14c7-4176-bb2a-afc7b77ffb71",
+    "resource": {
+      "resourceType": "Immunization",
+      "id": "083cf2f6-14c7-4176-bb2a-afc7b77ffb71",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Influenza-Hochdosis-Impfstoff, Saison 2026/2027, am 14.10.2026, Charge FLU2026-0815</div>"
+      },
+      "status": "completed",
+      "vaccineCode": {
+        "coding": [ {
+          "system": "http://www.whocc.no/atc",
+          "code": "J07BB",
+          "display": "Influenza vaccines"
+        } ],
+        "text": "Influenza-Hochdosis-Impfstoff, Saison 2026/2027"
+      },
+      "patient": {
+        "reference": "urn:uuid:46f46f88-153a-47cd-864a-20ae6271e306",
+        "display": "Erika Mustermann"
+      },
+      "occurrenceDateTime": "2026-10-14",
+      "lotNumber": "FLU2026-0815",
+      "protocolApplied": [ {
+        "series": "Saison 2026/2027",
+        "targetDisease": [ {
+          "coding": [ {
+            "system": "http://snomed.info/sct",
+            "code": "6142004",
+            "display": "Influenza (disorder)"
+          } ]
+        } ],
+        "_doseNumberPositiveInt": {
+          "extension": [ {
+            "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+            "valueCode": "unknown"
+          } ]
+        }
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:c8d40387-8f11-43c8-9d25-8d025a4c0f43",
+    "resource": {
+      "resourceType": "Immunization",
+      "id": "c8d40387-8f11-43c8-9d25-8d025a4c0f43",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Pneumokokken-Konjugatimpfstoff PCV20, am 22.05.2024, Charge PNE2024-4711, einmalige Impfung</div>"
+      },
+      "status": "completed",
+      "vaccineCode": {
+        "coding": [ {
+          "system": "http://www.whocc.no/atc",
+          "code": "J07AL",
+          "display": "Pneumococcal vaccines"
+        } ],
+        "text": "Pneumokokken-Konjugatimpfstoff PCV20"
+      },
+      "patient": {
+        "reference": "urn:uuid:46f46f88-153a-47cd-864a-20ae6271e306",
+        "display": "Erika Mustermann"
+      },
+      "occurrenceDateTime": "2024-05-22",
+      "lotNumber": "PNE2024-4711",
+      "protocolApplied": [ {
+        "series": "Einmalimpfung",
+        "targetDisease": [ {
+          "coding": [ {
+            "system": "http://snomed.info/sct",
+            "code": "16814004",
+            "display": "Pneumococcal infectious disease (disorder)"
+          } ]
+        } ],
+        "doseNumberPositiveInt": 1,
+        "seriesDosesPositiveInt": 1
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:cdb199ab-2c24-4dee-9bad-912eaa1b3f9a",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "cdb199ab-2c24-4dee-9bad-912eaa1b3f9a",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Postoperative Pneumonie nach TEP (2024-03), ausgeheilt</div>"
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "resolved",
+          "display": "Resolved"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "314978007",
+          "display": "Postoperative pneumonia"
+        } ],
+        "text": "Postoperative Pneumonie nach TEP"
+      },
+      "subject": {
+        "reference": "urn:uuid:46f46f88-153a-47cd-864a-20ae6271e306",
+        "display": "Erika Mustermann"
+      },
+      "onsetDateTime": "2024-03",
+      "note": [ {
+        "text": "Behandlung zunächst mit Ampicillin/Sulbactam, danach Levofloxacin."
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:46430675-282e-48a1-862e-a6ca2cd32c1a",
+    "resource": {
+      "resourceType": "Location",
+      "id": "46430675-282e-48a1-862e-a6ca2cd32c1a",
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">UKSH Campus Lübeck</div>"
+      },
+      "name": "UKSH Campus Lübeck"
+    }
+  }, {
+    "fullUrl": "urn:uuid:b491fae6-12ce-4584-8744-816bd178f3e0",
+    "resource": {
+      "resourceType": "Device",
+      "id": "b491fae6-12ce-4584-8744-816bd178f3e0",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Künstliches Hüftgelenk links, Hersteller und Modell unbekannt</div>"
+      },
+      "type": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "303533002",
+          "display": "Hip joint implant (physical object)"
+        } ],
+        "text": "Künstliches Hüftgelenk (Hersteller/Modell unbekannt)"
+      },
+      "patient": {
+        "reference": "urn:uuid:46f46f88-153a-47cd-864a-20ae6271e306",
+        "display": "Erika Mustermann"
+      },
+      "note": [ {
+        "text": "Hersteller und Modell nicht bekannt."
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:36ad9748-8455-4e6a-af93-119bfece2960",
+    "resource": {
+      "resourceType": "DeviceUseStatement",
+      "id": "36ad9748-8455-4e6a-af93-119bfece2960",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Künstliches Hüftgelenk links seit 2024-03-01</div>"
+      },
+      "status": "active",
+      "subject": {
+        "reference": "urn:uuid:46f46f88-153a-47cd-864a-20ae6271e306",
+        "display": "Erika Mustermann"
+      },
+      "timingDateTime": "2024-03-01",
+      "device": {
+        "reference": "urn:uuid:b491fae6-12ce-4584-8744-816bd178f3e0",
+        "display": "Künstliches Hüftgelenk"
+      },
+      "bodySite": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "362907004",
+          "display": "Left hip joint structure"
+        } ],
+        "text": "Hüftgelenk links"
+      }
+    }
+  }, {
+    "fullUrl": "urn:uuid:71d07661-a100-423b-a0f4-fcce2fe70499",
+    "resource": {
+      "resourceType": "Procedure",
+      "id": "71d07661-a100-423b-a0f4-fcce2fe70499",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Hüftgelenkersatz links (TEP) am 01.03.2024, UKSH Campus Lübeck; Komplikation: postoperative Pneumonie</div>"
+      },
+      "status": "completed",
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "770606008",
+          "display": "Total replacement of left hip joint"
+        } ],
+        "text": "Hüftgelenkersatz links (TEP)"
+      },
+      "subject": {
+        "reference": "urn:uuid:46f46f88-153a-47cd-864a-20ae6271e306",
+        "display": "Erika Mustermann"
+      },
+      "performedDateTime": "2024-03-01",
+      "location": {
+        "reference": "urn:uuid:46430675-282e-48a1-862e-a6ca2cd32c1a",
+        "display": "UKSH Campus Lübeck"
+      },
+      "reasonCode": [ {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "5913000",
+          "display": "Fracture of neck of femur (disorder)"
+        } ]
+      } ],
+      "bodySite": [ {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "362907004",
+          "display": "Left hip joint structure"
+        } ]
+      } ],
+      "complicationDetail": [ {
+        "reference": "urn:uuid:cdb199ab-2c24-4dee-9bad-912eaa1b3f9a",
+        "display": "Postoperative Pneumonie"
+      } ],
+      "note": [ {
+        "text": "Komplikation: Lungenentzündung (Pneumonie) nach der Operation."
+      } ],
+      "focalDevice": [ {
+        "manipulated": {
+          "reference": "urn:uuid:b491fae6-12ce-4584-8744-816bd178f3e0",
+          "display": "Künstliches Hüftgelenk"
+        }
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:dd862a29-1bd3-43e7-b8dd-cb1d18d744cd",
+    "resource": {
+      "resourceType": "Procedure",
+      "id": "dd862a29-1bd3-43e7-b8dd-cb1d18d744cd",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Koronarangiographie am 12.06.2019: Verengungen in allen drei Herzkranzgefäßen</div>"
+      },
+      "status": "completed",
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "33367005",
+          "display": "Angiography of coronary artery (procedure)"
+        } ],
+        "text": "Koronarangiographie"
+      },
+      "subject": {
+        "reference": "urn:uuid:46f46f88-153a-47cd-864a-20ae6271e306",
+        "display": "Erika Mustermann"
+      },
+      "performedDateTime": "2019-06-12",
+      "outcome": {
+        "text": "Verengungen in allen drei Herzkranzgefäßen (3-Gefäß-KHK); keine Stents oder Bypass-OP, medikamentöse Behandlung"
+      },
+      "note": [ {
+        "text": "Untersuchung der Herzkranzgefäße mit Kontrastmittel."
+      } ]
+    }
+  }, {
+    "fullUrl": "urn:uuid:11d4d10a-fb9d-467d-8d83-be85f6952ee7",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "11d4d10a-fb9d-467d-8d83-be85f6952ee7",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips" ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Z. n. TEP linkes Hüftgelenk (2024-03-01) nach Sturz mit Schenkelhalsfraktur</div>"
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "inactive",
+          "display": "Inactive"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "763654002",
+          "display": "Hip joint prosthesis present (finding)"
+        } ],
+        "text": "Z. n. TEP linkes Hüftgelenk"
+      },
+      "bodySite": [ {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "362907004",
+          "display": "Left hip joint structure"
+        } ]
+      } ],
+      "subject": {
+        "reference": "urn:uuid:46f46f88-153a-47cd-864a-20ae6271e306",
+        "display": "Erika Mustermann"
+      },
+      "onsetDateTime": "2024-03-01",
+      "note": [ {
+        "text": "Nach Sturz mit Schenkelhalsfraktur."
+      } ]
+    }
+  } ]
+}

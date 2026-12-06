@@ -28,7 +28,7 @@ public class IpsProcedures {
         u.setSubject(patientRef);
         u.setDevice(deviceRef);
         u.setTiming(new DateTimeType("2024-03-01"));
-        CodeableConcept site = FhirSetup.concept(SCT, "303533002", "Hip joint implant (physical object)");
+        CodeableConcept site = FhirSetup.concept(SCT, "362907004", "Left hip joint structure");   // Körperstelle, nicht das Implantat
         site.setText("Hüftgelenk links");
         u.setBodySite(site);
         FhirSetup.setText(u, "Künstliches Hüftgelenk links seit 2024-03-01");
@@ -39,15 +39,12 @@ public class IpsProcedures {
                                 Reference pneumonieRef, Reference deviceRef) {
         Procedure p = new Procedure();
         p.setStatus(Procedure.ProcedureStatus.COMPLETED);
-        CodeableConcept code = FhirSetup.concept(SCT, "398010007", "Prosthetic arthroplasty of hip (procedure)");
+        CodeableConcept code = FhirSetup.concept(SCT, "770606008", "Total replacement of left hip joint"); // präkoordiniert: Totalendoprothese + Seite links
         code.setText("Hüftgelenkersatz links (TEP)");
         p.setCode(code);
         p.setSubject(patientRef);
         p.setPerformed(new DateTimeType("2024-03-01"));
-
-        p.addBodySite(FhirSetup.concept(SCT, "24136001", "Hip joint structure (body structure)"));   // Hüftgelenk
-        p.addBodySite(FhirSetup.concept(SCT, "7771000", "Left (qualifier value)"));   // links
-
+        p.addBodySite(FhirSetup.concept(SCT, "362907004", "Left hip joint structure"));   // linkes Hüftgelenk
         p.setLocation(locationRef);
         p.addReasonCode(FhirSetup.concept(SCT, "5913000", "Fracture of neck of femur (disorder)")); // Schenkelhalsfraktur
         p.addComplicationDetail(pneumonieRef);

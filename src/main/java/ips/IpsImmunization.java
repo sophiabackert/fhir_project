@@ -21,7 +21,12 @@ public class IpsImmunization {
         Immunization.ImmunizationProtocolAppliedComponent p = i.addProtocolApplied();
         p.setSeries("Saison 2026/2027");
         p.addTargetDisease(FhirSetup.concept(SCT, "6142004", "Influenza (disorder)"));
-        p.setDoseNumber(new StringType("unbekannt"));   // Kennzeichnung der fehlenden Angabe
+        // Dosisnummer in der Aufgabe nicht angegeben -> als unbekannt kennzeichnen
+        PositiveIntType dose = new PositiveIntType();
+        dose.addExtension(new Extension(
+                "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+                new CodeType("unknown")));
+        p.setDoseNumber(dose);
 
         FhirSetup.setText(i, "Influenza-Hochdosis-Impfstoff, Saison 2026/2027, am 14.10.2026, Charge FLU2026-0815");
         return i;

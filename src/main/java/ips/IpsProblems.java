@@ -15,7 +15,8 @@ public class IpsProblems {
         section.setCode(FhirSetup.concept("http://loinc.org", "11450-4", "Problem list - Reported"));
         section.setText(FhirSetup.narrative(
                 "<ul>"
-                        + "<li>3-Gefäß-KHK, seit 01.02.2026, Schweregrad mild</li>"
+                        + "<li>3-Gefäß-KHK, bekannt seit 2019 (Koronarangiographie), befundet und therapiert seit 01.02.2026, "
+                        + "Schweregrad mild</li>"
                         + "<li>Demenz bei Alzheimer-Krankheit, seit 2020</li>"
                         + "</ul>"));
 
@@ -38,7 +39,10 @@ public class IpsProblems {
 
         c.setSubject(patientRef);
         c.setOnset(new DateTimeType("2019-06-12"));
-        c.setRecordedDateElement(new DateTimeType("2026-02-01"));
+        // "befundet am 2026-02-01" -> Datum der Feststellung
+        c.addExtension(new Extension(
+                "http://hl7.org/fhir/StructureDefinition/condition-assertedDate",
+                new DateTimeType("2026-02-01")));
         c.addNote().setText("gut medikamentös therapierbar");
 
         //Befunder ist nicht namentlich bekannt
@@ -62,12 +66,12 @@ public class IpsProblems {
                 "http://terminology.hl7.org/CodeSystem/condition-ver-status", "confirmed", "Confirmed"));
         c.addCategory(FhirSetup.concept(
                 "http://terminology.hl7.org/CodeSystem/condition-category",  "problem-list-item", "Problem List Item"));
-        c.getSeverity().addExtension(new Extension(
-                DAR_URL, new CodeType("unknown")));
         c.setCode(FhirSetup.concept(SNOMED, "26929004", "Alzheimer's disease"));
         c.getCode().setText("Demenz bei Alzheimer-Krankheit");
         c.setSubject(patientRef);
-        c.setOnset(new DateTimeType("2020"));
+        c.addExtension(new Extension(
+                "http://hl7.org/fhir/StructureDefinition/condition-assertedDate",
+                new DateTimeType("2020")));
         c.getAsserter().setDisplay("Befunder (Name unbekannt)")
                 .addExtension(new Extension(
                 DAR_URL, new CodeType("unknown")));

@@ -63,6 +63,11 @@ public class IpsMedication {
         s.setMedication(medRef);
         s.setSubject(patientRef);
         s.setDateAssertedElement(new DateTimeType("2026-10-01"));
+        DateTimeType eff = new DateTimeType();   // kein Wert
+        eff.addExtension(new Extension(
+                "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+                new CodeType("unknown")));
+        s.setEffective(eff);
         s.addNote().setText("Quelle: Medikationsplan des Hausarztes, Stand 2026-10-01");
         FhirSetup.setText(s, text);
         return s;
