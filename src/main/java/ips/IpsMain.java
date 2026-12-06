@@ -81,6 +81,43 @@ public class IpsMain {
                         + "<li>2024-05-22: Pneumokokken-Konjugatimpfstoff PCV20, Charge PNE2024-4711</li></ul>",
                 immunizationRefs);
 
+        Reference pneumonieRef = doc.add(IpsPastIllness.pneumonie(patientRef), "Condition-uv-ips", "Postoperative Pneumonie");
+        Reference ukshRef      = doc.add(IpsProcedures.uksh(), null, "UKSH Campus Lübeck");
+        Reference deviceRef    = doc.add(IpsProcedures.huefte(patientRef), "Device-uv-ips", "Künstliches Hüftgelenk");
+        Reference deviceUseRef = doc.add(IpsProcedures.hueftUse(deviceRef, patientRef), "DeviceUseStatement-uv-ips", "Künstliches Hüftgelenk links");
+
+        List<Reference> procedureRefs = new ArrayList<>();
+        procedureRefs.add(doc.add(IpsProcedures.tep(patientRef, ukshRef, pneumonieRef, deviceRef),
+                "Procedure-uv-ips", "Hüftgelenkersatz links"));
+        procedureRefs.add(doc.add(IpsProcedures.koronarangiographie(patientRef),
+                "Procedure-uv-ips", "Koronarangiographie"));
+
+        addSection(composition, "History of Procedures", "47519-4",
+                "History of Procedures Document",
+                "<ul><li>2024-03-01: Hüftgelenkersatz links (TEP), UKSH Campus Lübeck; Komplikation: postoperative Pneumonie</li>"
+                        + "<li>2019-06-12: Koronarangiographie; Verengungen in allen drei Herzkranzgefäßen</li></ul>",
+                procedureRefs);
+
+        List<Reference> deviceRefs = new ArrayList<>();
+        deviceRefs.add(deviceUseRef);
+        addSection(composition, "Medical Devices", "46264-8",
+                "History of medical device use",
+                "<ul><li>Künstliches Hüftgelenk links seit 2024-03-01 (Hersteller/Modell unbekannt)</li></ul>",
+                deviceRefs);
+
+        Reference zTepRef = doc.add(IpsPastIllness.zustandNachTep(patientRef),
+                "Condition-uv-ips", "Z. n. TEP linkes Hüftgelenk");
+
+        List<Reference> pastRefs = new ArrayList<>();
+        pastRefs.add(zTepRef);
+        pastRefs.add(pneumonieRef);   // schon bei 1.3.8 im Bundle, hier nur wiederverwendet
+
+        addSection(composition, "History of Past Illness", "11348-0",
+                "History of Past illness Narrative",
+                "<ul><li>Z. n. TEP linkes Hüftgelenk (2024-03-01) nach Sturz mit Schenkelhalsfraktur</li>"
+                        + "<li>Z. n. postoperativer Pneumonie nach TEP</li></ul>",
+                pastRefs);
+
         FhirSetup.save(doc.getBundle(), "ips_bundle.json");
         System.out.println("Gespeichert: output/ips_bundle.json");
     }
